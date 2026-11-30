@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796049115,
+  "generatedAt": 1796049119,
   "totalViewers": 1289,
-  "totalShinies": 5262638,
+  "totalShinies": 5263638,
   "pageSize": 100,
   "entries": [
     {
@@ -351,23 +351,23 @@
     },
     {
       "rank": 70,
+      "name": "mlem86",
+      "shinies": 14156
+    },
+    {
+      "rank": 71,
       "name": "freakofnature122",
       "shinies": 13822
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "globe2deag",
       "shinies": 13648
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "professor_bar",
       "shinies": 13634
-    },
-    {
-      "rank": 73,
-      "name": "mlem86",
-      "shinies": 13156
     },
     {
       "rank": 74,
