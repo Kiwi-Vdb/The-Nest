@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796046835,
+  "generatedAt": 1796047491,
   "totalViewers": 1289,
-  "totalShinies": 5260670,
+  "totalShinies": 5261004,
   "pageSize": 100,
   "entries": [
     {
@@ -581,18 +581,18 @@
     },
     {
       "rank": 116,
+      "name": "jadedkross",
+      "shinies": 8908
+    },
+    {
+      "rank": 117,
       "name": "kingbenjai21",
       "shinies": 8670
     },
     {
-      "rank": 117,
+      "rank": 118,
       "name": "simplygraceful_",
       "shinies": 8588
-    },
-    {
-      "rank": 118,
-      "name": "jadedkross",
-      "shinies": 8574
     },
     {
       "rank": 119,
