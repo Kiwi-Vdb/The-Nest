@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796047491,
+  "generatedAt": 1796047610,
   "totalViewers": 1289,
-  "totalShinies": 5261004,
+  "totalShinies": 5261154,
   "pageSize": 100,
   "entries": [
     {
@@ -561,28 +561,28 @@
     },
     {
       "rank": 112,
+      "name": "jadedkross",
+      "shinies": 9058
+    },
+    {
+      "rank": 113,
       "name": "01shimbo",
       "shinies": 9008
     },
     {
-      "rank": 113,
+      "rank": 114,
       "name": "heavywater00",
       "shinies": 9008
     },
     {
-      "rank": 114,
+      "rank": 115,
       "name": "justus541",
       "shinies": 9008
     },
     {
-      "rank": 115,
+      "rank": 116,
       "name": "tjallex",
       "shinies": 9004
-    },
-    {
-      "rank": 116,
-      "name": "jadedkross",
-      "shinies": 8908
     },
     {
       "rank": 117,
