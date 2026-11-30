@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1796045029,
+  "generatedAt": 1796045516,
   "totalViewers": 1289,
-  "totalShinies": 5258516,
+  "totalShinies": 5259184,
   "pageSize": 100,
   "entries": [
     {
       "rank": 1,
       "name": "bot_kiwi_birb",
-      "shinies": 363326
+      "shinies": 363660
     },
     {
       "rank": 2,
@@ -366,28 +366,28 @@
     },
     {
       "rank": 73,
+      "name": "mlem86",
+      "shinies": 13156
+    },
+    {
+      "rank": 74,
       "name": "warriot",
       "shinies": 13124
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "coffeeconceder",
       "shinies": 13088
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "toszii",
       "shinies": 12974
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "bizzyrex",
       "shinies": 12941
-    },
-    {
-      "rank": 77,
-      "name": "mlem86",
-      "shinies": 12822
     },
     {
       "rank": 78,
