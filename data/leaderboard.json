@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796062856,
+  "generatedAt": 1796063148,
   "totalViewers": 1297,
-  "totalShinies": 5300894,
+  "totalShinies": 5301894,
   "pageSize": 100,
   "entries": [
     {
@@ -76,18 +76,18 @@
     },
     {
       "rank": 15,
+      "name": "hobbitsenlive",
+      "shinies": 50684
+    },
+    {
+      "rank": 16,
       "name": "watchmedothis",
       "shinies": 50414
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "cozzwald",
       "shinies": 50338
-    },
-    {
-      "rank": 17,
-      "name": "hobbitsenlive",
-      "shinies": 49684
     },
     {
       "rank": 18,
