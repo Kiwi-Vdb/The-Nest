@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1796052596,
+  "generatedAt": 1796052719,
   "totalViewers": 1290,
-  "totalShinies": 5268790,
+  "totalShinies": 5270790,
   "pageSize": 100,
   "entries": [
     {
       "rank": 1,
       "name": "bot_kiwi_birb",
-      "shinies": 364660
+      "shinies": 365660
     },
     {
       "rank": 2,
@@ -341,18 +341,18 @@
     },
     {
       "rank": 68,
+      "name": "mlem86",
+      "shinies": 15156
+    },
+    {
+      "rank": 69,
       "name": "esebian_",
       "shinies": 15018
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "kingjaos",
       "shinies": 14626
-    },
-    {
-      "rank": 70,
-      "name": "mlem86",
-      "shinies": 14156
     },
     {
       "rank": 71,
