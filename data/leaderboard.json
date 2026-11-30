@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796063748,
+  "generatedAt": 1796063987,
   "totalViewers": 1297,
-  "totalShinies": 5306228,
+  "totalShinies": 5306562,
   "pageSize": 100,
   "entries": [
     {
@@ -371,23 +371,23 @@
     },
     {
       "rank": 74,
+      "name": "bizzyrex",
+      "shinies": 13275
+    },
+    {
+      "rank": 75,
       "name": "warriot",
       "shinies": 13124
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "coffeeconceder",
       "shinies": 13088
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "toszii",
       "shinies": 12974
-    },
-    {
-      "rank": 77,
-      "name": "bizzyrex",
-      "shinies": 12941
     },
     {
       "rank": 78,
