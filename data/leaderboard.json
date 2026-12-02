@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796228764,
+  "generatedAt": 1796228802,
   "totalViewers": 1315,
-  "totalShinies": 5381012,
+  "totalShinies": 5381162,
   "pageSize": 100,
   "entries": [
     {
@@ -926,18 +926,18 @@
     },
     {
       "rank": 185,
+      "name": "fiddler112",
+      "shinies": 5490
+    },
+    {
+      "rank": 186,
       "name": "derbeichtvater",
       "shinies": 5488
     },
     {
-      "rank": 186,
+      "rank": 187,
       "name": "ayinde8262",
       "shinies": 5484
-    },
-    {
-      "rank": 187,
-      "name": "fiddler112",
-      "shinies": 5340
     },
     {
       "rank": 188,
