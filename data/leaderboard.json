@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796221623,
+  "generatedAt": 1796221671,
   "totalViewers": 1302,
-  "totalShinies": 5320178,
+  "totalShinies": 5320512,
   "pageSize": 100,
   "entries": [
     {
@@ -486,23 +486,23 @@
     },
     {
       "rank": 97,
+      "name": "kazmazel",
+      "shinies": 10670
+    },
+    {
+      "rank": 98,
       "name": "lelalolul",
       "shinies": 10654
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "florio_bar",
       "shinies": 10604
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "skvonchboyz",
       "shinies": 10338
-    },
-    {
-      "rank": 100,
-      "name": "kazmazel",
-      "shinies": 10336
     },
     {
       "rank": 101,
