@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796235769,
+  "generatedAt": 1796235955,
   "totalViewers": 1326,
-  "totalShinies": 5444426,
+  "totalShinies": 5444626,
   "pageSize": 100,
   "entries": [
     {
@@ -71,13 +71,13 @@
     },
     {
       "rank": 14,
-      "name": "cozzwald",
-      "shinies": 52822
+      "name": "hobbitsenlive",
+      "shinies": 53352
     },
     {
       "rank": 15,
-      "name": "hobbitsenlive",
-      "shinies": 52352
+      "name": "cozzwald",
+      "shinies": 52822
     },
     {
       "rank": 16,
@@ -806,83 +806,83 @@
     },
     {
       "rank": 161,
-      "name": "kotaotake",
-      "shinies": 6588
-    },
-    {
-      "rank": 162,
       "name": "evohunz",
       "shinies": 6490
     },
     {
-      "rank": 163,
+      "rank": 162,
       "name": "fiddler112",
       "shinies": 6490
     },
     {
-      "rank": 164,
+      "rank": 163,
       "name": "sh4zbot",
       "shinies": 6486
     },
     {
-      "rank": 165,
+      "rank": 164,
       "name": "chickenman6712",
       "shinies": 6424
     },
     {
-      "rank": 166,
+      "rank": 165,
       "name": "sementti_",
       "shinies": 6344
     },
     {
-      "rank": 167,
+      "rank": 166,
       "name": "alubum",
       "shinies": 6338
     },
     {
-      "rank": 168,
+      "rank": 167,
       "name": "primalgamingnexus",
       "shinies": 6154
     },
     {
-      "rank": 169,
+      "rank": 168,
       "name": "serendipitous_liquidator",
       "shinies": 6092
     },
     {
-      "rank": 170,
+      "rank": 169,
       "name": "roaminincherno",
       "shinies": 6026
     },
     {
-      "rank": 171,
+      "rank": 170,
       "name": "issith",
       "shinies": 6006
     },
     {
-      "rank": 172,
+      "rank": 171,
       "name": "arksalot",
       "shinies": 6002
     },
     {
-      "rank": 173,
+      "rank": 172,
       "name": "wishcraft4u2",
       "shinies": 6002
     },
     {
-      "rank": 174,
+      "rank": 173,
       "name": "shadowisperke",
       "shinies": 5974
     },
     {
-      "rank": 175,
+      "rank": 174,
       "name": "statesector",
       "shinies": 5822
     },
     {
-      "rank": 176,
+      "rank": 175,
       "name": "alissathebee",
       "shinies": 5820
+    },
+    {
+      "rank": 176,
+      "name": "kotaotake",
+      "shinies": 5788
     },
     {
       "rank": 177,
