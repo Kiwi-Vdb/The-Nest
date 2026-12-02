@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796222496,
+  "generatedAt": 1796223175,
   "totalViewers": 1304,
-  "totalShinies": 5323348,
+  "totalShinies": 5322848,
   "pageSize": 100,
   "entries": [
     {
@@ -161,18 +161,18 @@
     },
     {
       "rank": 32,
-      "name": "wholooksform3",
-      "shinies": 29750
-    },
-    {
-      "rank": 33,
       "name": "ilotusuk",
       "shinies": 29454
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "hells_hound_",
       "shinies": 29430
+    },
+    {
+      "rank": 34,
+      "name": "wholooksform3",
+      "shinies": 29250
     },
     {
       "rank": 35,
