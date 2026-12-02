@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796224993,
+  "generatedAt": 1796225113,
   "totalViewers": 1313,
-  "totalShinies": 5337470,
+  "totalShinies": 5338470,
   "pageSize": 100,
   "entries": [
     {
@@ -296,23 +296,23 @@
     },
     {
       "rank": 59,
+      "name": "zoowieke",
+      "shinies": 17504
+    },
+    {
+      "rank": 60,
       "name": "tdostalker",
       "shinies": 17024
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "zeeburgapm",
       "shinies": 16662
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "franzdk_",
       "shinies": 16556
-    },
-    {
-      "rank": 62,
-      "name": "zoowieke",
-      "shinies": 16504
     },
     {
       "rank": 63,
