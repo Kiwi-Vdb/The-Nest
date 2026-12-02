@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796232104,
+  "generatedAt": 1796232160,
   "totalViewers": 1319,
-  "totalShinies": 5413076,
+  "totalShinies": 5413410,
   "pageSize": 100,
   "entries": [
     {
@@ -466,23 +466,23 @@
     },
     {
       "rank": 93,
+      "name": "oumuamua_i1",
+      "shinies": 11274
+    },
+    {
+      "rank": 94,
       "name": "dinduriot12",
       "shinies": 11104
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "literallylilacc",
       "shinies": 11020
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "liarturil",
       "shinies": 10976
-    },
-    {
-      "rank": 96,
-      "name": "oumuamua_i1",
-      "shinies": 10940
     },
     {
       "rank": 97,
