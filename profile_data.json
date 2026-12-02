@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796236920,
+  "generated_at": 1796237093,
   "viewers": {
     "000daddyy": {
       "username": "000daddyy",
@@ -2794,7 +2794,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 1002,
+        "balance": 1336,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
