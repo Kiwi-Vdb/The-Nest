@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796225979,
+  "generatedAt": 1796226104,
   "totalViewers": 1315,
-  "totalShinies": 5351568,
+  "totalShinies": 5351902,
   "pageSize": 100,
   "entries": [
     {
@@ -461,33 +461,33 @@
     },
     {
       "rank": 92,
+      "name": "bartender_11",
+      "shinies": 11162
+    },
+    {
+      "rank": 93,
       "name": "dinduriot12",
       "shinies": 11104
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "literallylilacc",
       "shinies": 11020
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "liarturil",
       "shinies": 10976
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "oumuamua_i1",
       "shinies": 10940
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "florio_bar",
       "shinies": 10938
-    },
-    {
-      "rank": 97,
-      "name": "bartender_11",
-      "shinies": 10828
     },
     {
       "rank": 98,
