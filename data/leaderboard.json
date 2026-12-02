@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796231712,
+  "generatedAt": 1796231978,
   "totalViewers": 1319,
-  "totalShinies": 5410074,
+  "totalShinies": 5410742,
   "pageSize": 100,
   "entries": [
     {
@@ -152,7 +152,7 @@
     {
       "rank": 30,
       "name": "deverhr",
-      "shinies": 31264
+      "shinies": 31598
     },
     {
       "rank": 31,
@@ -391,23 +391,23 @@
     },
     {
       "rank": 78,
+      "name": "heltoff",
+      "shinies": 13062
+    },
+    {
+      "rank": 79,
       "name": "randy_uk",
       "shinies": 13060
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "toszii",
       "shinies": 12974
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "nightfalldeceit",
       "shinies": 12762
-    },
-    {
-      "rank": 81,
-      "name": "heltoff",
-      "shinies": 12728
     },
     {
       "rank": 82,
