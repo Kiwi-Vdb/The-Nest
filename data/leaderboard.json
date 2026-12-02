@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796230919,
+  "generatedAt": 1796230922,
   "totalViewers": 1317,
-  "totalShinies": 5386772,
+  "totalShinies": 5386922,
   "pageSize": 100,
   "entries": [
     {
@@ -2531,32 +2531,32 @@
     },
     {
       "rank": 506,
+      "name": "tehannihilaterer",
+      "shinies": 1636
+    },
+    {
+      "rank": 507,
       "name": "broccolidoc",
       "shinies": 1486
     },
     {
-      "rank": 507,
+      "rank": 508,
       "name": "kopiewelt",
       "shinies": 1486
     },
     {
-      "rank": 508,
+      "rank": 509,
       "name": "leyline_leila",
       "shinies": 1486
     },
     {
-      "rank": 509,
+      "rank": 510,
       "name": "okzst",
       "shinies": 1486
     },
     {
-      "rank": 510,
-      "name": "raikohh",
-      "shinies": 1486
-    },
-    {
       "rank": 511,
-      "name": "tehannihilaterer",
+      "name": "raikohh",
       "shinies": 1486
     },
     {
