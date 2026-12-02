@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796236287,
+  "generatedAt": 1796236307,
   "totalViewers": 1326,
-  "totalShinies": 5446944,
+  "totalShinies": 5448278,
   "pageSize": 100,
   "entries": [
     {
@@ -32,7 +32,7 @@
     {
       "rank": 6,
       "name": "bar_outofmana",
-      "shinies": 91970
+      "shinies": 92970
     },
     {
       "rank": 7,
@@ -691,38 +691,38 @@
     },
     {
       "rank": 138,
-      "name": "philaeux",
+      "name": "neugrenade",
       "shinies": 7822
     },
     {
       "rank": 139,
+      "name": "philaeux",
+      "shinies": 7822
+    },
+    {
+      "rank": 140,
       "name": "daddy_aurora",
       "shinies": 7670
     },
     {
-      "rank": 140,
+      "rank": 141,
       "name": "markus_franz",
       "shinies": 7668
     },
     {
-      "rank": 141,
+      "rank": 142,
       "name": "phenomenejbd",
       "shinies": 7492
     },
     {
-      "rank": 142,
+      "rank": 143,
       "name": "dreadyfire",
       "shinies": 7490
     },
     {
-      "rank": 143,
+      "rank": 144,
       "name": "evohunz",
       "shinies": 7490
-    },
-    {
-      "rank": 144,
-      "name": "neugrenade",
-      "shinies": 7488
     },
     {
       "rank": 145,
