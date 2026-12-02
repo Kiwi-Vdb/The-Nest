@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796230976,
+  "generatedAt": 1796231275,
   "totalViewers": 1318,
-  "totalShinies": 5387256,
+  "totalShinies": 5387590,
   "pageSize": 100,
   "entries": [
     {
@@ -451,18 +451,18 @@
     },
     {
       "rank": 90,
+      "name": "bartender_11",
+      "shinies": 11496
+    },
+    {
+      "rank": 91,
       "name": "hexu0x",
       "shinies": 11342
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "chronicsonic",
       "shinies": 11306
-    },
-    {
-      "rank": 92,
-      "name": "bartender_11",
-      "shinies": 11162
     },
     {
       "rank": 93,
