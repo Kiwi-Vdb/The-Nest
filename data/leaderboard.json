@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796229006,
+  "generatedAt": 1796229074,
   "totalViewers": 1315,
-  "totalShinies": 5381496,
+  "totalShinies": 5381830,
   "pageSize": 100,
   "entries": [
     {
@@ -501,23 +501,23 @@
     },
     {
       "rank": 100,
+      "name": "hamoodlovespoop",
+      "shinies": 10514
+    },
+    {
+      "rank": 101,
       "name": "skvonchboyz",
       "shinies": 10338
     },
     {
-      "rank": 101,
+      "rank": 102,
       "name": "ruphin",
       "shinies": 10306
     },
     {
-      "rank": 102,
+      "rank": 103,
       "name": "aidannaut",
       "shinies": 10302
-    },
-    {
-      "rank": 103,
-      "name": "hamoodlovespoop",
-      "shinies": 10180
     },
     {
       "rank": 104,
