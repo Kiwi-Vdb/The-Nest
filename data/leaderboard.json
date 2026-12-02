@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796237093,
+  "generatedAt": 1796237268,
   "totalViewers": 1327,
-  "totalShinies": 5451964,
+  "totalShinies": 5452964,
   "pageSize": 100,
   "entries": [
     {
@@ -431,28 +431,28 @@
     },
     {
       "rank": 86,
+      "name": "bartender_11",
+      "shinies": 12496
+    },
+    {
+      "rank": 87,
       "name": "iyc2",
       "shinies": 12414
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "sewer_strutt",
       "shinies": 12342
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "kazmazel",
       "shinies": 11670
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "pauperbanaan",
       "shinies": 11574
-    },
-    {
-      "rank": 90,
-      "name": "bartender_11",
-      "shinies": 11496
     },
     {
       "rank": 91,
