@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796235311,
+  "generatedAt": 1796235365,
   "totalViewers": 1326,
-  "totalShinies": 5442558,
+  "totalShinies": 5441758,
   "pageSize": 100,
   "entries": [
     {
@@ -441,33 +441,33 @@
     },
     {
       "rank": 88,
-      "name": "dinduriot12",
-      "shinies": 12088
-    },
-    {
-      "rank": 89,
       "name": "kazmazel",
       "shinies": 11670
     },
     {
-      "rank": 90,
+      "rank": 89,
       "name": "pauperbanaan",
       "shinies": 11574
     },
     {
-      "rank": 91,
+      "rank": 90,
       "name": "bartender_11",
       "shinies": 11496
     },
     {
-      "rank": 92,
+      "rank": 91,
       "name": "hexu0x",
       "shinies": 11342
     },
     {
-      "rank": 93,
+      "rank": 92,
       "name": "chronicsonic",
       "shinies": 11306
+    },
+    {
+      "rank": 93,
+      "name": "dinduriot12",
+      "shinies": 11288
     },
     {
       "rank": 94,
