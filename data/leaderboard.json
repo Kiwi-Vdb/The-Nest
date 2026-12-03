@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796304639,
+  "generatedAt": 1796304814,
   "totalViewers": 1345,
-  "totalShinies": 5468930,
+  "totalShinies": 5469264,
   "pageSize": 100,
   "entries": [
     {
@@ -266,18 +266,18 @@
     },
     {
       "rank": 53,
+      "name": "franzdk_",
+      "shinies": 19374
+    },
+    {
+      "rank": 54,
       "name": "streamelements",
       "shinies": 19336
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "hellzi3",
       "shinies": 19100
-    },
-    {
-      "rank": 55,
-      "name": "franzdk_",
-      "shinies": 19040
     },
     {
       "rank": 56,
