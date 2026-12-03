@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796303199,
+  "generatedAt": 1796303394,
   "totalViewers": 1327,
-  "totalShinies": 5455270,
+  "totalShinies": 5455604,
   "pageSize": 100,
   "entries": [
     {
@@ -561,23 +561,23 @@
     },
     {
       "rank": 112,
+      "name": "01shimbo",
+      "shinies": 9342
+    },
+    {
+      "rank": 113,
       "name": "scrotaledema",
       "shinies": 9304
     },
     {
-      "rank": 113,
+      "rank": 114,
       "name": "cmdr_zod",
       "shinies": 9242
     },
     {
-      "rank": 114,
+      "rank": 115,
       "name": "evil_potato__",
       "shinies": 9176
-    },
-    {
-      "rank": 115,
-      "name": "01shimbo",
-      "shinies": 9008
     },
     {
       "rank": 116,
