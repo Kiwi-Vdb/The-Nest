@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796420401,
+  "generatedAt": 1796422103,
   "totalViewers": 1347,
-  "totalShinies": 5495090,
+  "totalShinies": 5495424,
   "pageSize": 100,
   "entries": [
     {
@@ -596,28 +596,28 @@
     },
     {
       "rank": 119,
+      "name": "jjones666",
+      "shinies": 8824
+    },
+    {
+      "rank": 120,
       "name": "spartan77s7",
       "shinies": 8672
     },
     {
-      "rank": 120,
+      "rank": 121,
       "name": "kingbenjai21",
       "shinies": 8670
     },
     {
-      "rank": 121,
+      "rank": 122,
       "name": "autopilot1337",
       "shinies": 8646
     },
     {
-      "rank": 122,
+      "rank": 123,
       "name": "simplygraceful_",
       "shinies": 8588
-    },
-    {
-      "rank": 123,
-      "name": "jjones666",
-      "shinies": 8490
     },
     {
       "rank": 124,
