@@ -1,30 +1,30 @@
 {
-  "generatedAt": 1796446201,
-  "rotationGeneratedAt": 1796419101,
-  "nextRotationAt": 1796505501,
+  "generatedAt": 1796506863,
+  "rotationGeneratedAt": 1796506863,
+  "nextRotationAt": 1796593263,
   "rotationHours": 24,
   "cooldownHours": 48,
   "highlights": [
     {
-      "category": "loot_box_champion",
+      "category": "prediction_champion",
       "group": "viewer",
-      "icon": "◇",
-      "title": "Loot Box Legend",
-      "copy": "itsvdb has opened 41 loot boxes."
+      "icon": "✓",
+      "title": "Prediction Champion",
+      "copy": "sharpishdog has won 10 predictions."
     },
     {
-      "category": "highest_gamba_win",
+      "category": "busiest_prediction",
       "group": "event",
-      "icon": "◆",
-      "title": "Biggest Gamba Win",
-      "copy": "our_lord_and_savior_gonk won 1,700 Shinies in one spin."
+      "icon": "●",
+      "title": "Biggest Prediction",
+      "copy": "12 viewers picked sides on “Who wins 5v5 on Starwatcher?”."
     },
     {
-      "category": "community_unlocks",
+      "category": "community_gamba_wins",
       "group": "community",
-      "icon": "♛",
-      "title": "Unlock Collection",
-      "copy": "Viewers have collected 158 cosmetics and text effects."
+      "icon": "◆",
+      "title": "Winning Spins",
+      "copy": "The community has landed 1 winning Gamba spin."
     }
   ]
 }
