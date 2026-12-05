@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796436474,
+  "generatedAt": 1796437252,
   "totalViewers": 1347,
-  "totalShinies": 5519304,
+  "totalShinies": 5520304,
   "pageSize": 100,
   "entries": [
     {
@@ -161,23 +161,23 @@
     },
     {
       "rank": 32,
+      "name": "imth3apollo",
+      "shinies": 31010
+    },
+    {
+      "rank": 33,
       "name": "siven12",
       "shinies": 30848
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "hells_hound_",
       "shinies": 30764
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "1shadowcreature",
       "shinies": 30306
-    },
-    {
-      "rank": 35,
-      "name": "imth3apollo",
-      "shinies": 30010
     },
     {
       "rank": 36,
