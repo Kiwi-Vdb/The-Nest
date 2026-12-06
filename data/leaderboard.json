@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796558678,
+  "generatedAt": 1796558742,
   "totalViewers": 1348,
-  "totalShinies": 5553820,
+  "totalShinies": 5553320,
   "pageSize": 100,
   "entries": [
     {
@@ -246,18 +246,18 @@
     },
     {
       "rank": 49,
-      "name": "goliathmaroof",
-      "shinies": 20732
-    },
-    {
-      "rank": 50,
       "name": "ruwetuin",
       "shinies": 20678
     },
     {
-      "rank": 51,
+      "rank": 50,
       "name": "jermeis7er",
       "shinies": 20344
+    },
+    {
+      "rank": 51,
+      "name": "goliathmaroof",
+      "shinies": 20232
     },
     {
       "rank": 52,
