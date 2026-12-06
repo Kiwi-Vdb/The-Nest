@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796553119,
+  "generatedAt": 1796553562,
   "totalViewers": 1347,
-  "totalShinies": 5541634,
+  "totalShinies": 5542302,
   "pageSize": 100,
   "entries": [
     {
@@ -391,23 +391,23 @@
     },
     {
       "rank": 78,
+      "name": "heltoff",
+      "shinies": 13396
+    },
+    {
+      "rank": 79,
       "name": "bizzyrex",
       "shinies": 13275
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "warriot",
       "shinies": 13124
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "coffeeconceder",
       "shinies": 13088
-    },
-    {
-      "rank": 81,
-      "name": "heltoff",
-      "shinies": 13062
     },
     {
       "rank": 82,
@@ -451,13 +451,13 @@
     },
     {
       "rank": 90,
-      "name": "kazmazel",
-      "shinies": 11670
+      "name": "oumuamua_i1",
+      "shinies": 11942
     },
     {
       "rank": 91,
-      "name": "oumuamua_i1",
-      "shinies": 11608
+      "name": "kazmazel",
+      "shinies": 11670
     },
     {
       "rank": 92,
