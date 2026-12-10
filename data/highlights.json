@@ -1,16 +1,16 @@
 {
-  "generatedAt": 1796562501,
-  "rotationGeneratedAt": 1796506863,
-  "nextRotationAt": 1796593263,
+  "generatedAt": 1796901639,
+  "rotationGeneratedAt": 1796901639,
+  "nextRotationAt": 1796988039,
   "rotationHours": 24,
   "cooldownHours": 48,
   "highlights": [
     {
-      "category": "prediction_champion",
+      "category": "collection_champion",
       "group": "viewer",
-      "icon": "✓",
-      "title": "Prediction Champion",
-      "copy": "sharpishdog has won 10 predictions."
+      "icon": "♛",
+      "title": "Nest Collector",
+      "copy": "itsvdb owns 68 cosmetics and text effects."
     },
     {
       "category": "busiest_prediction",
@@ -20,11 +20,11 @@
       "copy": "12 viewers picked sides on “Who wins 5v5 on Starwatcher?”."
     },
     {
-      "category": "community_gamba_wins",
+      "category": "community_loot_boxes",
       "group": "community",
-      "icon": "✦",
-      "title": "Winning Spins",
-      "copy": "More community data is needed for this highlight."
+      "icon": "◇",
+      "title": "Boxes Opened",
+      "copy": "The community has opened 109 loot boxes."
     }
   ]
 }

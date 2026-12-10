@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796562501,
+  "generated_at": 1796901639,
   "viewers": {
     "000daddyy": {
       "username": "000daddyy",
@@ -1020,7 +1020,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 38914,
+        "balance": 39248,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -1489,6 +1489,32 @@
         "available": true,
         "label": "Shinies",
         "balance": 6338,
+        "message": "Kiwi Birb-owned viewer currency."
+      },
+      "metal": {
+        "available": false,
+        "label": "Metal",
+        "message": "Replaced by Shinies in Kiwi Birb v3.0.0."
+      },
+      "cosmetics_unlocked": [],
+      "text_effects_unlocked": [],
+      "current_text_effect": null,
+      "loot_boxes_opened": 0,
+      "recent_unlocks": [],
+      "totals": {
+        "cosmetics_unlocked": 0,
+        "cosmetics_available": 47,
+        "text_effects_unlocked": 0,
+        "text_effects_available": 25,
+        "recent_unlocks": 0
+      }
+    },
+    "amalmyr": {
+      "username": "amalmyr",
+      "shinies": {
+        "available": true,
+        "label": "Shinies",
+        "balance": 334,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -9990,7 +10016,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 668,
+        "balance": 1002,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -14454,7 +14480,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 3670,
+        "balance": 4004,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -15032,6 +15058,32 @@
         "available": true,
         "label": "Shinies",
         "balance": 5002,
+        "message": "Kiwi Birb-owned viewer currency."
+      },
+      "metal": {
+        "available": false,
+        "label": "Metal",
+        "message": "Replaced by Shinies in Kiwi Birb v3.0.0."
+      },
+      "cosmetics_unlocked": [],
+      "text_effects_unlocked": [],
+      "current_text_effect": null,
+      "loot_boxes_opened": 0,
+      "recent_unlocks": [],
+      "totals": {
+        "cosmetics_unlocked": 0,
+        "cosmetics_available": 47,
+        "text_effects_unlocked": 0,
+        "text_effects_available": 25,
+        "recent_unlocks": 0
+      }
+    },
+    "imradma": {
+      "username": "imradma",
+      "shinies": {
+        "available": true,
+        "label": "Shinies",
+        "balance": 334,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -17680,7 +17732,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 44014,
+        "balance": 44348,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -22107,7 +22159,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 41684,
+        "balance": 42018,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -30910,6 +30962,32 @@
         "recent_unlocks": 0
       }
     },
+    "styxannihilator": {
+      "username": "styxannihilator",
+      "shinies": {
+        "available": true,
+        "label": "Shinies",
+        "balance": 334,
+        "message": "Kiwi Birb-owned viewer currency."
+      },
+      "metal": {
+        "available": false,
+        "label": "Metal",
+        "message": "Replaced by Shinies in Kiwi Birb v3.0.0."
+      },
+      "cosmetics_unlocked": [],
+      "text_effects_unlocked": [],
+      "current_text_effect": null,
+      "loot_boxes_opened": 0,
+      "recent_unlocks": [],
+      "totals": {
+        "cosmetics_unlocked": 0,
+        "cosmetics_available": 47,
+        "text_effects_unlocked": 0,
+        "text_effects_available": 25,
+        "recent_unlocks": 0
+      }
+    },
     "stzerorm1n": {
       "username": "stzerorm1n",
       "shinies": {
@@ -35098,7 +35176,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 28344,
+        "balance": 28678,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -36528,7 +36606,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 1334,
+        "balance": 1668,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
