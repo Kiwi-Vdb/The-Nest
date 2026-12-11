@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1797030483,
+  "generatedAt": 1797031497,
   "totalViewers": 1370,
-  "totalShinies": 5580414,
+  "totalShinies": 5582414,
   "pageSize": 100,
   "entries": [
     {
       "rank": 1,
       "name": "bot_kiwi_birb",
-      "shinies": 386334
+      "shinies": 387334
     },
     {
       "rank": 2,
@@ -251,23 +251,23 @@
     },
     {
       "rank": 50,
+      "name": "mlem86",
+      "shinies": 20824
+    },
+    {
+      "rank": 51,
       "name": "lordjammacus",
       "shinies": 20594
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "jermeis7er",
       "shinies": 20344
     },
     {
-      "rank": 52,
+      "rank": 53,
       "name": "goliathmaroof",
       "shinies": 19900
-    },
-    {
-      "rank": 53,
-      "name": "mlem86",
-      "shinies": 19824
     },
     {
       "rank": 54,
