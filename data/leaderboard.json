@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797098488,
+  "generatedAt": 1797098583,
   "totalViewers": 1371,
-  "totalShinies": 5586720,
+  "totalShinies": 5587204,
   "pageSize": 100,
   "entries": [
     {
@@ -246,18 +246,18 @@
     },
     {
       "rank": 49,
+      "name": "lordjammacus",
+      "shinies": 21078
+    },
+    {
+      "rank": 50,
       "name": "ruwetuin",
       "shinies": 21012
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "mlem86",
       "shinies": 20824
-    },
-    {
-      "rank": 51,
-      "name": "lordjammacus",
-      "shinies": 20594
     },
     {
       "rank": 52,
