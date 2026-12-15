@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797362567,
+  "generatedAt": 1797362691,
   "totalViewers": 1398,
-  "totalShinies": 5676106,
+  "totalShinies": 5676440,
   "pageSize": 100,
   "entries": [
     {
@@ -456,18 +456,18 @@
     },
     {
       "rank": 91,
+      "name": "hexu0x",
+      "shinies": 11676
+    },
+    {
+      "rank": 92,
       "name": "kazmazel",
       "shinies": 11670
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "pauperbanaan",
       "shinies": 11574
-    },
-    {
-      "rank": 93,
-      "name": "hexu0x",
-      "shinies": 11342
     },
     {
       "rank": 94,
