@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797349082,
+  "generatedAt": 1797349202,
   "totalViewers": 1391,
-  "totalShinies": 5645060,
+  "totalShinies": 5646060,
   "pageSize": 100,
   "entries": [
     {
@@ -301,28 +301,28 @@
     },
     {
       "rank": 60,
+      "name": "westcanada",
+      "shinies": 17680
+    },
+    {
+      "rank": 61,
       "name": "12f5b0a",
       "shinies": 17670
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "zoowieke",
       "shinies": 17504
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "tdostalker",
       "shinies": 17024
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "dhisame",
       "shinies": 16916
-    },
-    {
-      "rank": 64,
-      "name": "westcanada",
-      "shinies": 16680
     },
     {
       "rank": 65,
