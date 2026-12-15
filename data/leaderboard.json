@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797344583,
+  "generatedAt": 1797344761,
   "totalViewers": 1387,
-  "totalShinies": 5613346,
+  "totalShinies": 5614680,
   "pageSize": 100,
   "entries": [
     {
@@ -316,38 +316,38 @@
     },
     {
       "rank": 63,
+      "name": "jimmy_norris",
+      "shinies": 16790
+    },
+    {
+      "rank": 64,
       "name": "zeeburgapm",
       "shinies": 16662
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "goobmilk",
       "shinies": 16428
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "westcanada",
       "shinies": 16346
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "elronoce",
       "shinies": 16304
     },
     {
-      "rank": 67,
-      "name": "steffa92",
-      "shinies": 16010
-    },
-    {
       "rank": 68,
       "name": "randy_uk",
-      "shinies": 15878
+      "shinies": 16212
     },
     {
       "rank": 69,
-      "name": "jimmy_norris",
-      "shinies": 15790
+      "name": "steffa92",
+      "shinies": 16010
     },
     {
       "rank": 70,
