@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797344454,
+  "generatedAt": 1797344580,
   "totalViewers": 1387,
-  "totalShinies": 5612678,
+  "totalShinies": 5613012,
   "pageSize": 100,
   "entries": [
     {
@@ -401,18 +401,18 @@
     },
     {
       "rank": 80,
+      "name": "rgricus",
+      "shinies": 13344
+    },
+    {
+      "rank": 81,
       "name": "warriot",
       "shinies": 13124
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "coffeeconceder",
       "shinies": 13088
-    },
-    {
-      "rank": 82,
-      "name": "rgricus",
-      "shinies": 13010
     },
     {
       "rank": 83,
