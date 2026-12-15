@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797356599,
+  "generatedAt": 1797357391,
   "totalViewers": 1392,
-  "totalShinies": 5655534,
+  "totalShinies": 5656534,
   "pageSize": 100,
   "entries": [
     {
@@ -91,18 +91,18 @@
     },
     {
       "rank": 18,
+      "name": "chuffingbear",
+      "shinies": 50018
+    },
+    {
+      "rank": 19,
       "name": "jigglyjake22",
       "shinies": 49988
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "mesaber",
       "shinies": 49254
-    },
-    {
-      "rank": 20,
-      "name": "chuffingbear",
-      "shinies": 49018
     },
     {
       "rank": 21,
