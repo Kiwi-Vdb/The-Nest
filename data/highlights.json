@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797102673,
-  "rotationGeneratedAt": 1797027687,
-  "nextRotationAt": 1797114087,
+  "generatedAt": 1797340183,
+  "rotationGeneratedAt": 1797340183,
+  "nextRotationAt": 1797426583,
   "rotationHours": 24,
   "cooldownHours": 48,
   "highlights": [
@@ -13,11 +13,11 @@
       "copy": "bot_kiwi_birb leads the flock with 388,668 Shinies."
     },
     {
-      "category": "latest_unlock",
+      "category": "biggest_prediction_prize",
       "group": "event",
-      "icon": "✧",
-      "title": "Fresh Unlock",
-      "copy": "rosiescarlet unlocked Cat Ears (Common)."
+      "icon": "✓",
+      "title": "Biggest Prediction Prize",
+      "copy": "4 viewers won 69,000 Shinies each on “Will the VDB build pay off?”."
     },
     {
       "category": "community_prediction_entries",
