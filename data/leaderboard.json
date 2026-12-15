@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797360034,
+  "generatedAt": 1797360094,
   "totalViewers": 1396,
-  "totalShinies": 5667282,
+  "totalShinies": 5667616,
   "pageSize": 100,
   "entries": [
     {
@@ -751,43 +751,43 @@
     },
     {
       "rank": 150,
+      "name": "ozyais",
+      "shinies": 7344
+    },
+    {
+      "rank": 151,
       "name": "issith",
       "shinies": 7340
     },
     {
-      "rank": 151,
+      "rank": 152,
       "name": "frydac",
       "shinies": 7336
     },
     {
-      "rank": 152,
+      "rank": 153,
       "name": "themrduffy",
       "shinies": 7334
     },
     {
-      "rank": 153,
+      "rank": 154,
       "name": "meowcatmeowmeowcat",
       "shinies": 7278
     },
     {
-      "rank": 154,
+      "rank": 155,
       "name": "chickenman6712",
       "shinies": 7242
     },
     {
-      "rank": 155,
+      "rank": 156,
       "name": "chrisgw",
       "shinies": 7156
     },
     {
-      "rank": 156,
+      "rank": 157,
       "name": "thechronographer",
       "shinies": 7122
-    },
-    {
-      "rank": 157,
-      "name": "ozyais",
-      "shinies": 7010
     },
     {
       "rank": 158,
