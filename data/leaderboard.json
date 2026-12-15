@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797348602,
+  "generatedAt": 1797348663,
   "totalViewers": 1390,
-  "totalShinies": 5639392,
+  "totalShinies": 5640392,
   "pageSize": 100,
   "entries": [
     {
@@ -66,18 +66,18 @@
     },
     {
       "rank": 13,
+      "name": "cozzwald",
+      "shinies": 55792
+    },
+    {
+      "rank": 14,
       "name": "massivemankey",
       "shinies": 55654
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "hobbitsenlive",
       "shinies": 55020
-    },
-    {
-      "rank": 15,
-      "name": "cozzwald",
-      "shinies": 54792
     },
     {
       "rank": 16,
