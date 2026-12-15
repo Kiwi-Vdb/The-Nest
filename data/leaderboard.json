@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797358288,
+  "generatedAt": 1797358353,
   "totalViewers": 1393,
-  "totalShinies": 5658354,
+  "totalShinies": 5659354,
   "pageSize": 100,
   "entries": [
     {
@@ -321,43 +321,43 @@
     },
     {
       "rank": 64,
+      "name": "kingjaos",
+      "shinies": 17078
+    },
+    {
+      "rank": 65,
       "name": "tdostalker",
       "shinies": 17024
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "kirinokirino",
       "shinies": 16860
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "zeeburgapm",
       "shinies": 16662
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "goobmilk",
       "shinies": 16428
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "steffa92",
       "shinies": 16344
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "elronoce",
       "shinies": 16304
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "randy_uk",
       "shinies": 16212
-    },
-    {
-      "rank": 71,
-      "name": "kingjaos",
-      "shinies": 16078
     },
     {
       "rank": 72,
