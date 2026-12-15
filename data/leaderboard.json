@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797348107,
+  "generatedAt": 1797348362,
   "totalViewers": 1390,
-  "totalShinies": 5637392,
+  "totalShinies": 5638392,
   "pageSize": 100,
   "entries": [
     {
@@ -291,28 +291,28 @@
     },
     {
       "rank": 58,
+      "name": "jimmy_norris",
+      "shinies": 17940
+    },
+    {
+      "rank": 59,
       "name": "bonghits4cthulhu",
       "shinies": 17728
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "12f5b0a",
       "shinies": 17670
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "zoowieke",
       "shinies": 17504
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "tdostalker",
       "shinies": 17024
-    },
-    {
-      "rank": 62,
-      "name": "jimmy_norris",
-      "shinies": 16940
     },
     {
       "rank": 63,
