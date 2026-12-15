@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797347882,
+  "generatedAt": 1797347917,
   "totalViewers": 1390,
-  "totalShinies": 5635908,
+  "totalShinies": 5636058,
   "pageSize": 100,
   "entries": [
     {
@@ -766,18 +766,18 @@
     },
     {
       "rank": 153,
+      "name": "azecthebutcher",
+      "shinies": 7270
+    },
+    {
+      "rank": 154,
       "name": "chrisgw",
       "shinies": 7156
     },
     {
-      "rank": 154,
+      "rank": 155,
       "name": "thechronographer",
       "shinies": 7122
-    },
-    {
-      "rank": 155,
-      "name": "azecthebutcher",
-      "shinies": 7120
     },
     {
       "rank": 156,
