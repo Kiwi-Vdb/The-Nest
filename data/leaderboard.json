@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797345641,
+  "generatedAt": 1797345703,
   "totalViewers": 1389,
-  "totalShinies": 5620970,
+  "totalShinies": 5621120,
   "pageSize": 100,
   "entries": [
     {
@@ -311,13 +311,13 @@
     },
     {
       "rank": 62,
-      "name": "dhisame",
-      "shinies": 16916
+      "name": "jimmy_norris",
+      "shinies": 16940
     },
     {
       "rank": 63,
-      "name": "jimmy_norris",
-      "shinies": 16790
+      "name": "dhisame",
+      "shinies": 16916
     },
     {
       "rank": 64,
