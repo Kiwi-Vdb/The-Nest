@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797343487,
+  "generatedAt": 1797343638,
   "totalViewers": 1387,
-  "totalShinies": 5611228,
+  "totalShinies": 5611378,
   "pageSize": 100,
   "entries": [
     {
@@ -1141,18 +1141,18 @@
     },
     {
       "rank": 228,
+      "name": "wematinw",
+      "shinies": 4640
+    },
+    {
+      "rank": 229,
       "name": "eunice1000",
       "shinies": 4636
     },
     {
-      "rank": 229,
+      "rank": 230,
       "name": "erevos187",
       "shinies": 4604
-    },
-    {
-      "rank": 230,
-      "name": "wematinw",
-      "shinies": 4490
     },
     {
       "rank": 231,
