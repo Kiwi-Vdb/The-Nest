@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797359600,
+  "generatedAt": 1797359718,
   "totalViewers": 1394,
-  "totalShinies": 5662860,
+  "totalShinies": 5663194,
   "pageSize": 100,
   "entries": [
     {
@@ -631,23 +631,23 @@
     },
     {
       "rank": 126,
+      "name": "itsfuntolose",
+      "shinies": 8638
+    },
+    {
+      "rank": 127,
       "name": "breeefty83",
       "shinies": 8484
     },
     {
-      "rank": 127,
+      "rank": 128,
       "name": "sterling_victor5",
       "shinies": 8484
     },
     {
-      "rank": 128,
+      "rank": 129,
       "name": "d_roi_d",
       "shinies": 8338
-    },
-    {
-      "rank": 129,
-      "name": "itsfuntolose",
-      "shinies": 8304
     },
     {
       "rank": 130,
