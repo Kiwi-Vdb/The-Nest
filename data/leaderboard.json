@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797359851,
+  "generatedAt": 1797359910,
   "totalViewers": 1396,
-  "totalShinies": 5664830,
+  "totalShinies": 5665464,
   "pageSize": 100,
   "entries": [
     {
@@ -102,7 +102,7 @@
     {
       "rank": 20,
       "name": "mesaber",
-      "shinies": 49254
+      "shinies": 49738
     },
     {
       "rank": 21,
@@ -621,18 +621,18 @@
     },
     {
       "rank": 124,
+      "name": "itsfuntolose",
+      "shinies": 8788
+    },
+    {
+      "rank": 125,
       "name": "kingbenjai21",
       "shinies": 8670
     },
     {
-      "rank": 125,
+      "rank": 126,
       "name": "autopilot1337",
       "shinies": 8646
-    },
-    {
-      "rank": 126,
-      "name": "itsfuntolose",
-      "shinies": 8638
     },
     {
       "rank": 127,
