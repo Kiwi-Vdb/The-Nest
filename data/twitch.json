@@ -27,8 +27,8 @@
   "thumbnailUrl": "",
   "channel": "itsvdb",
   "twitchUrl": "https://www.twitch.tv/itsVDB",
-  "statusUpdatedAt": 1797365773,
-  "clipsUpdatedAt": 1797360182,
+  "statusUpdatedAt": 1797704949,
+  "clipsUpdatedAt": 1797704951,
   "clips": [
     {
       "id": "CrispyScaryQuailCoolStoryBro-PBicWive2wnTm7pr",
@@ -36,7 +36,7 @@
       "url": "https://www.twitch.tv/itsvdb/clip/CrispyScaryQuailCoolStoryBro-PBicWive2wnTm7pr",
       "embedUrl": "https://clips.twitch.tv/embed?clip=CrispyScaryQuailCoolStoryBro-PBicWive2wnTm7pr",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/19ee29dd-5390-43cb-8d69-228b5a96f128/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 1,
+      "views": 27,
       "duration": 30.0,
       "createdAt": "2026-12-15T18:33:54Z"
     },
