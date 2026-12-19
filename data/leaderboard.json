@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797712305,
+  "generatedAt": 1797712410,
   "totalViewers": 1404,
-  "totalShinies": 5737080,
+  "totalShinies": 5737230,
   "pageSize": 100,
   "entries": [
     {
@@ -426,18 +426,18 @@
     },
     {
       "rank": 85,
+      "name": "rowanmorseyt",
+      "shinies": 12606
+    },
+    {
+      "rank": 86,
       "name": "blopson",
       "shinies": 12510
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "bartender_11",
       "shinies": 12496
-    },
-    {
-      "rank": 87,
-      "name": "rowanmorseyt",
-      "shinies": 12456
     },
     {
       "rank": 88,
