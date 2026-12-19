@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797707296,
+  "generatedAt": 1797707399,
   "totalViewers": 1404,
-  "totalShinies": 5704064,
+  "totalShinies": 5704548,
   "pageSize": 100,
   "entries": [
     {
@@ -321,18 +321,18 @@
     },
     {
       "rank": 64,
+      "name": "zeeburgapm",
+      "shinies": 17146
+    },
+    {
+      "rank": 65,
       "name": "tdostalker",
       "shinies": 17024
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "kirinokirino",
       "shinies": 16860
-    },
-    {
-      "rank": 66,
-      "name": "zeeburgapm",
-      "shinies": 16662
     },
     {
       "rank": 67,
