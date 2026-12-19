@@ -1,23 +1,12 @@
 {
-  "generatedAt": 1797713317,
-  "active": true,
-  "status": "closed",
-  "id": 1797713197,
-  "question": "Who wins?",
-  "prize": 3000,
-  "totalPicks": 1,
-  "startedAt": 1797713197,
-  "closedAt": 1797713317,
-  "options": [
-    {
-      "label": "tm",
-      "votes": 1,
-      "percent": 100.0
-    },
-    {
-      "label": "pro",
-      "votes": 0,
-      "percent": 0.0
-    }
-  ]
+  "generatedAt": 1797715834,
+  "active": false,
+  "status": "inactive",
+  "id": null,
+  "question": "No prediction open",
+  "prize": 0,
+  "totalPicks": 0,
+  "startedAt": null,
+  "closedAt": null,
+  "options": []
 }

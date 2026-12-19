@@ -1,7 +1,15 @@
 {
-  "generatedAt": 1797715755,
+  "generatedAt": 1797715835,
   "count": 50,
   "activities": [
+    {
+      "id": "6847937ba81fa0cb",
+      "type": "prediction",
+      "who": "bar_outofmana",
+      "text": "won 3,000 Shinies in a prediction: Who wins?",
+      "timestamp": 1797715832,
+      "amount": 3000
+    },
     {
       "id": "383545d8ee990cef",
       "type": "unlock",
@@ -489,16 +497,6 @@
       "text": "unlocked Hiking Boots",
       "timestamp": 1788358574,
       "rarity": "uncommon",
-      "category": "Kiwi Boots / Shoes",
-      "rewardType": "cosmetic"
-    },
-    {
-      "id": "b3e96f55f86d6f6e",
-      "type": "unlock",
-      "who": "hunbleeone",
-      "text": "unlocked Blue Sneakers",
-      "timestamp": 1788358545,
-      "rarity": "common",
       "category": "Kiwi Boots / Shoes",
       "rewardType": "cosmetic"
     }
