@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797707718,
+  "generatedAt": 1797707778,
   "totalViewers": 1404,
-  "totalShinies": 5706518,
+  "totalShinies": 5706018,
   "pageSize": 100,
   "entries": [
     {
@@ -536,28 +536,28 @@
     },
     {
       "rank": 107,
-      "name": "bm_caspian",
-      "shinies": 10304
-    },
-    {
-      "rank": 108,
       "name": "aidannaut",
       "shinies": 10302
     },
     {
-      "rank": 109,
+      "rank": 108,
       "name": "jadedkross",
       "shinies": 10058
     },
     {
-      "rank": 110,
+      "rank": 109,
       "name": "7voodoodragon",
       "shinies": 10004
     },
     {
-      "rank": 111,
+      "rank": 110,
       "name": "colonp",
       "shinies": 9820
+    },
+    {
+      "rank": 111,
+      "name": "bm_caspian",
+      "shinies": 9804
     },
     {
       "rank": 112,
