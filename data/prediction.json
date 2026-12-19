@@ -1,23 +1,12 @@
 {
-  "generatedAt": 1797719701,
-  "active": true,
-  "status": "closed",
-  "id": 1797719581,
-  "question": "Who wins?",
-  "prize": 3000,
+  "generatedAt": 1797720597,
+  "active": false,
+  "status": "inactive",
+  "id": null,
+  "question": "No prediction open",
+  "prize": 0,
   "totalPicks": 0,
-  "startedAt": 1797719581,
-  "closedAt": 1797719701,
-  "options": [
-    {
-      "label": "pro",
-      "votes": 0,
-      "percent": 0
-    },
-    {
-      "label": "apm",
-      "votes": 0,
-      "percent": 0
-    }
-  ]
+  "startedAt": null,
+  "closedAt": null,
+  "options": []
 }
