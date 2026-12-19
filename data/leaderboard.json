@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797709612,
+  "generatedAt": 1797709758,
   "totalViewers": 1404,
-  "totalShinies": 5730184,
+  "totalShinies": 5730334,
   "pageSize": 100,
   "entries": [
     {
@@ -841,18 +841,18 @@
     },
     {
       "rank": 168,
+      "name": "dme_wraxell",
+      "shinies": 6604
+    },
+    {
+      "rank": 169,
       "name": "serendipitous_liquidator",
       "shinies": 6576
     },
     {
-      "rank": 169,
+      "rank": 170,
       "name": "sh4zbot",
       "shinies": 6486
-    },
-    {
-      "rank": 170,
-      "name": "dme_wraxell",
-      "shinies": 6454
     },
     {
       "rank": 171,
