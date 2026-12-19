@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797709572,
+  "generatedAt": 1797709612,
   "totalViewers": 1404,
-  "totalShinies": 5730034,
+  "totalShinies": 5730184,
   "pageSize": 100,
   "entries": [
     {
@@ -1561,23 +1561,23 @@
     },
     {
       "rank": 312,
+      "name": "climate_changer",
+      "shinies": 3304
+    },
+    {
+      "rank": 313,
       "name": "chronopolis_sc",
       "shinies": 3302
     },
     {
-      "rank": 313,
+      "rank": 314,
       "name": "xixfr",
       "shinies": 3302
     },
     {
-      "rank": 314,
+      "rank": 315,
       "name": "tempest9867",
       "shinies": 3270
-    },
-    {
-      "rank": 315,
-      "name": "climate_changer",
-      "shinies": 3154
     },
     {
       "rank": 316,
