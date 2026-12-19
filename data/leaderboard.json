@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797720373,
+  "generatedAt": 1797720376,
   "totalViewers": 1408,
-  "totalShinies": 5779396,
+  "totalShinies": 5779730,
   "pageSize": 100,
   "entries": [
     {
@@ -291,18 +291,18 @@
     },
     {
       "rank": 58,
+      "name": "zoowieke",
+      "shinies": 18172
+    },
+    {
+      "rank": 59,
       "name": "westcanada",
       "shinies": 18014
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "jimmy_norris",
       "shinies": 17940
-    },
-    {
-      "rank": 60,
-      "name": "zoowieke",
-      "shinies": 17838
     },
     {
       "rank": 61,
