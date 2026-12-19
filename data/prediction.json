@@ -1,23 +1,23 @@
 {
-  "generatedAt": 1797713197,
+  "generatedAt": 1797713270,
   "active": true,
   "status": "open",
   "id": 1797713197,
   "question": "Who wins?",
   "prize": 3000,
-  "totalPicks": 0,
+  "totalPicks": 1,
   "startedAt": 1797713197,
   "closedAt": null,
   "options": [
     {
       "label": "tm",
-      "votes": 0,
-      "percent": 0
+      "votes": 1,
+      "percent": 100.0
     },
     {
       "label": "pro",
       "votes": 0,
-      "percent": 0
+      "percent": 0.0
     }
   ]
 }
