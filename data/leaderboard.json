@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797707222,
+  "generatedAt": 1797707251,
   "totalViewers": 1404,
-  "totalShinies": 5702278,
+  "totalShinies": 5703280,
   "pageSize": 100,
   "entries": [
     {
@@ -112,7 +112,7 @@
     {
       "rank": 22,
       "name": "our_lord_and_savior_gonk",
-      "shinies": 44070
+      "shinies": 44404
     },
     {
       "rank": 23,
@@ -211,13 +211,13 @@
     },
     {
       "rank": 42,
-      "name": "pownage227",
-      "shinies": 23100
+      "name": "beginna_",
+      "shinies": 23344
     },
     {
       "rank": 43,
-      "name": "beginna_",
-      "shinies": 23010
+      "name": "pownage227",
+      "shinies": 23100
     },
     {
       "rank": 44,
@@ -541,18 +541,18 @@
     },
     {
       "rank": 108,
+      "name": "bm_caspian",
+      "shinies": 10154
+    },
+    {
+      "rank": 109,
       "name": "jadedkross",
       "shinies": 10058
     },
     {
-      "rank": 109,
+      "rank": 110,
       "name": "7voodoodragon",
       "shinies": 10004
-    },
-    {
-      "rank": 110,
-      "name": "bm_caspian",
-      "shinies": 9820
     },
     {
       "rank": 111,
