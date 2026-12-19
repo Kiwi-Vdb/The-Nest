@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797706089,
+  "generatedAt": 1797706118,
   "totalViewers": 1402,
-  "totalShinies": 5695516,
+  "totalShinies": 5696000,
   "pageSize": 100,
   "entries": [
     {
@@ -236,18 +236,18 @@
     },
     {
       "rank": 47,
+      "name": "lordjammacus",
+      "shinies": 22046
+    },
+    {
+      "rank": 48,
       "name": "sashkorin",
       "shinies": 21978
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "snoopa_aoe",
       "shinies": 21678
-    },
-    {
-      "rank": 49,
-      "name": "lordjammacus",
-      "shinies": 21562
     },
     {
       "rank": 50,
