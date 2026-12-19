@@ -1,12 +1,23 @@
 {
-  "generatedAt": 1797709021,
-  "active": false,
-  "status": "inactive",
-  "id": null,
-  "question": "No prediction open",
-  "prize": 0,
+  "generatedAt": 1797713134,
+  "active": true,
+  "status": "open",
+  "id": 1797713134,
+  "question": "Who wins?",
+  "prize": 3000,
   "totalPicks": 0,
-  "startedAt": null,
+  "startedAt": 1797713134,
   "closedAt": null,
-  "options": []
+  "options": [
+    {
+      "label": "pro",
+      "votes": 0,
+      "percent": 0
+    },
+    {
+      "label": "tm",
+      "votes": 0,
+      "percent": 0
+    }
+  ]
 }
