@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797707884,
+  "generatedAt": 1797708022,
   "totalViewers": 1404,
-  "totalShinies": 5706836,
+  "totalShinies": 5705836,
   "pageSize": 100,
   "entries": [
     {
@@ -17,7 +17,7 @@
     {
       "rank": 3,
       "name": "hunbleeone",
-      "shinies": 129153
+      "shinies": 128653
     },
     {
       "rank": 4,
@@ -556,23 +556,23 @@
     },
     {
       "rank": 111,
-      "name": "bm_caspian",
-      "shinies": 9804
-    },
-    {
-      "rank": 112,
       "name": "itsfuntolose",
       "shinies": 9788
     },
     {
-      "rank": 113,
+      "rank": 112,
       "name": "rikkler",
       "shinies": 9670
     },
     {
-      "rank": 114,
+      "rank": 113,
       "name": "dzikimg",
       "shinies": 9488
+    },
+    {
+      "rank": 114,
+      "name": "bm_caspian",
+      "shinies": 9304
     },
     {
       "rank": 115,
