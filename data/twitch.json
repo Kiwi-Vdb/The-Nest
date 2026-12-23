@@ -18,17 +18,17 @@
     "updatedAt": "2026-11-27T12:12:13Z"
   },
   "live": true,
-  "viewers": 18,
-  "title": "Eclipse Random Map Gen 2v2 Tournament $450 Prize Pool!",
+  "viewers": 0,
+  "title": "Not even sure if its worth hosting rotato xD",
   "gameId": "517109",
   "gameName": "Beyond All Reason",
   "gameBoxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/517109_IGDB-285x380.jpg",
-  "startedAt": "2026-12-19T22:23:52Z",
+  "startedAt": "2026-12-23T14:16:12Z",
   "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itsvdb-{width}x{height}.jpg",
   "channel": "itsvdb",
   "twitchUrl": "https://www.twitch.tv/itsVDB",
-  "statusUpdatedAt": 1797721777,
-  "clipsUpdatedAt": 1797704951,
+  "statusUpdatedAt": 1798035392,
+  "clipsUpdatedAt": 1798035395,
   "clips": [
     {
       "id": "CrispyScaryQuailCoolStoryBro-PBicWive2wnTm7pr",
@@ -36,7 +36,7 @@
       "url": "https://www.twitch.tv/itsvdb/clip/CrispyScaryQuailCoolStoryBro-PBicWive2wnTm7pr",
       "embedUrl": "https://clips.twitch.tv/embed?clip=CrispyScaryQuailCoolStoryBro-PBicWive2wnTm7pr",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/19ee29dd-5390-43cb-8d69-228b5a96f128/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 27,
+      "views": 43,
       "duration": 30.0,
       "createdAt": "2026-12-15T18:33:54Z"
     },
