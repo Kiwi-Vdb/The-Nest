@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798038436,
+  "generatedAt": 1798038453,
   "totalViewers": 1421,
-  "totalShinies": 5800300,
+  "totalShinies": 5800784,
   "pageSize": 100,
   "entries": [
     {
@@ -431,23 +431,23 @@
     },
     {
       "rank": 86,
+      "name": "iyc2",
+      "shinies": 12898
+    },
+    {
+      "rank": 87,
       "name": "finstas",
       "shinies": 12638
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "blopson",
       "shinies": 12510
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "bartender_11",
       "shinies": 12496
-    },
-    {
-      "rank": 89,
-      "name": "iyc2",
-      "shinies": 12414
     },
     {
       "rank": 90,
