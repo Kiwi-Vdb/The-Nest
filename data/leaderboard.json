@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798037865,
+  "generatedAt": 1798037968,
   "totalViewers": 1420,
-  "totalShinies": 5797662,
+  "totalShinies": 5798146,
   "pageSize": 100,
   "entries": [
     {
@@ -286,23 +286,23 @@
     },
     {
       "rank": 57,
+      "name": "jimmy_norris",
+      "shinies": 18424
+    },
+    {
+      "rank": 58,
       "name": "westcanada",
       "shinies": 18348
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "oafsalot",
       "shinies": 18340
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "zoowieke",
       "shinies": 18172
-    },
-    {
-      "rank": 60,
-      "name": "jimmy_norris",
-      "shinies": 17940
     },
     {
       "rank": 61,
