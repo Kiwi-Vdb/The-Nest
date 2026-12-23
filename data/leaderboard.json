@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798039337,
+  "generatedAt": 1798039642,
   "totalViewers": 1423,
-  "totalShinies": 5805122,
+  "totalShinies": 5805456,
   "pageSize": 100,
   "entries": [
     {
@@ -751,33 +751,33 @@
     },
     {
       "rank": 150,
+      "name": "issith",
+      "shinies": 7674
+    },
+    {
+      "rank": 151,
       "name": "daddy_aurora",
       "shinies": 7670
     },
     {
-      "rank": 151,
+      "rank": 152,
       "name": "markus_franz",
       "shinies": 7668
     },
     {
-      "rank": 152,
+      "rank": 153,
       "name": "victorxii",
       "shinies": 7606
     },
     {
-      "rank": 153,
+      "rank": 154,
       "name": "phenomenejbd",
       "shinies": 7492
     },
     {
-      "rank": 154,
+      "rank": 155,
       "name": "dreadyfire",
       "shinies": 7490
-    },
-    {
-      "rank": 155,
-      "name": "issith",
-      "shinies": 7340
     },
     {
       "rank": 156,
