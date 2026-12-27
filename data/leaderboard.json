@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798375478,
+  "generatedAt": 1798375594,
   "totalViewers": 1426,
-  "totalShinies": 5831070,
+  "totalShinies": 5831404,
   "pageSize": 100,
   "entries": [
     {
@@ -436,23 +436,23 @@
     },
     {
       "rank": 87,
+      "name": "sewer_strutt",
+      "shinies": 12676
+    },
+    {
+      "rank": 88,
       "name": "finstas",
       "shinies": 12638
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "blopson",
       "shinies": 12510
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "bartender_11",
       "shinies": 12496
-    },
-    {
-      "rank": 90,
-      "name": "sewer_strutt",
-      "shinies": 12342
     },
     {
       "rank": 91,
