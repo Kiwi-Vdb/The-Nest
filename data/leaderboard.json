@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1798372568,
+  "generatedAt": 1798372755,
   "totalViewers": 1424,
-  "totalShinies": 5827580,
+  "totalShinies": 5828248,
   "pageSize": 100,
   "entries": [
     {
       "rank": 1,
       "name": "bot_kiwi_birb",
-      "shinies": 398674
+      "shinies": 399008
     },
     {
       "rank": 2,
@@ -231,18 +231,18 @@
     },
     {
       "rank": 46,
+      "name": "mlem86",
+      "shinies": 22492
+    },
+    {
+      "rank": 47,
       "name": "ruwetuin",
       "shinies": 22346
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "zzzzzvh",
       "shinies": 22346
-    },
-    {
-      "rank": 48,
-      "name": "mlem86",
-      "shinies": 22158
     },
     {
       "rank": 49,
