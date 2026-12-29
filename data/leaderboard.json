@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798571288,
+  "generatedAt": 1798571334,
   "totalViewers": 1439,
-  "totalShinies": 5894824,
+  "totalShinies": 5895024,
   "pageSize": 100,
   "entries": [
     {
@@ -17,7 +17,7 @@
     {
       "rank": 3,
       "name": "hunbleeone",
-      "shinies": 129273
+      "shinies": 130273
     },
     {
       "rank": 4,
@@ -426,43 +426,43 @@
     },
     {
       "rank": 85,
-      "name": "kingjaos",
-      "shinies": 13030
-    },
-    {
-      "rank": 86,
       "name": "toszii",
       "shinies": 12974
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "iyc2",
       "shinies": 12898
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "sewer_strutt",
       "shinies": 12676
     },
     {
-      "rank": 89,
+      "rank": 88,
       "name": "finstas",
       "shinies": 12638
     },
     {
-      "rank": 90,
+      "rank": 89,
       "name": "blopson",
       "shinies": 12510
     },
     {
-      "rank": 91,
+      "rank": 90,
       "name": "bartender_11",
       "shinies": 12496
     },
     {
-      "rank": 92,
+      "rank": 91,
       "name": "florio_bar",
       "shinies": 12272
+    },
+    {
+      "rank": 92,
+      "name": "kingjaos",
+      "shinies": 12230
     },
     {
       "rank": 93,
