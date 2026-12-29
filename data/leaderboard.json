@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1798567423,
+  "generatedAt": 1798567489,
   "totalViewers": 1439,
-  "totalShinies": 5894200,
+  "totalShinies": 5894868,
   "pageSize": 100,
   "entries": [
     {
       "rank": 1,
       "name": "bot_kiwi_birb",
-      "shinies": 404676
+      "shinies": 405010
     },
     {
       "rank": 2,
@@ -201,23 +201,23 @@
     },
     {
       "rank": 40,
+      "name": "mlem86",
+      "shinies": 26160
+    },
+    {
+      "rank": 41,
       "name": "pownage227",
       "shinies": 25920
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "halfyourlife",
       "shinies": 25894
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "tallerofin",
       "shinies": 25892
-    },
-    {
-      "rank": 43,
-      "name": "mlem86",
-      "shinies": 25826
     },
     {
       "rank": 44,
