@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798543791,
+  "generatedAt": 1798543828,
   "totalViewers": 1435,
-  "totalShinies": 5864850,
+  "totalShinies": 5865184,
   "pageSize": 100,
   "entries": [
     {
@@ -811,28 +811,28 @@
     },
     {
       "rank": 162,
+      "name": "sementti_",
+      "shinies": 7012
+    },
+    {
+      "rank": 163,
       "name": "dinduriot12",
       "shinies": 6990
     },
     {
-      "rank": 163,
+      "rank": 164,
       "name": "xflame",
       "shinies": 6940
     },
     {
-      "rank": 164,
+      "rank": 165,
       "name": "serendipitous_liquidator",
       "shinies": 6910
     },
     {
-      "rank": 165,
+      "rank": 166,
       "name": "fiddler112",
       "shinies": 6824
-    },
-    {
-      "rank": 166,
-      "name": "sementti_",
-      "shinies": 6678
     },
     {
       "rank": 167,
