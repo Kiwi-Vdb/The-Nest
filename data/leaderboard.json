@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798542135,
+  "generatedAt": 1798542228,
   "totalViewers": 1432,
-  "totalShinies": 5856010,
+  "totalShinies": 5858010,
   "pageSize": 100,
   "entries": [
     {
@@ -81,13 +81,13 @@
     },
     {
       "rank": 16,
-      "name": "blzbrg",
-      "shinies": 54284
+      "name": "jigglyjake22",
+      "shinies": 54326
     },
     {
       "rank": 17,
-      "name": "jigglyjake22",
-      "shinies": 53326
+      "name": "blzbrg",
+      "shinies": 54284
     },
     {
       "rank": 18,
@@ -351,28 +351,28 @@
     },
     {
       "rank": 70,
+      "name": "goliathmaroof",
+      "shinies": 16186
+    },
+    {
+      "rank": 71,
       "name": "kingjaos",
       "shinies": 16062
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "oumuamua_i1",
       "shinies": 15578
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "esebian_",
       "shinies": 15352
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "globe2deag",
       "shinies": 15318
-    },
-    {
-      "rank": 74,
-      "name": "goliathmaroof",
-      "shinies": 15186
     },
     {
       "rank": 75,
