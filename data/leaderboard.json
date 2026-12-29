@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798548289,
+  "generatedAt": 1798548339,
   "totalViewers": 1439,
-  "totalShinies": 5891050,
+  "totalShinies": 5891200,
   "pageSize": 100,
   "entries": [
     {
@@ -311,23 +311,23 @@
     },
     {
       "rank": 62,
-      "name": "steffa92",
+      "name": "kirinokirino",
       "shinies": 17678
     },
     {
       "rank": 63,
+      "name": "steffa92",
+      "shinies": 17678
+    },
+    {
+      "rank": 64,
       "name": "12f5b0a",
       "shinies": 17670
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "dhisame",
       "shinies": 17584
-    },
-    {
-      "rank": 65,
-      "name": "kirinokirino",
-      "shinies": 17528
     },
     {
       "rank": 66,
