@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798571085,
+  "generatedAt": 1798571094,
   "rotationGeneratedAt": 1798489480,
   "nextRotationAt": 1798575880,
   "rotationHours": 24,
@@ -10,7 +10,7 @@
       "group": "viewer",
       "icon": "✦",
       "title": "Shiny Hoarder",
-      "copy": "bot_kiwi_birb leads the flock with 405,010 Shinies."
+      "copy": "bot_kiwi_birb leads the flock with 406,010 Shinies."
     },
     {
       "category": "busiest_prediction",

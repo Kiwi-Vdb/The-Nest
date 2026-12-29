@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1798571085,
+  "generatedAt": 1798571094,
   "totalViewers": 1439,
-  "totalShinies": 5893490,
+  "totalShinies": 5895490,
   "pageSize": 100,
   "entries": [
     {
       "rank": 1,
       "name": "bot_kiwi_birb",
-      "shinies": 405010
+      "shinies": 406010
     },
     {
       "rank": 2,
@@ -191,18 +191,18 @@
     },
     {
       "rank": 38,
+      "name": "mlem86",
+      "shinies": 27160
+    },
+    {
+      "rank": 39,
       "name": "beginna_",
       "shinies": 27132
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "dog1isopen",
       "shinies": 26550
-    },
-    {
-      "rank": 40,
-      "name": "mlem86",
-      "shinies": 26160
     },
     {
       "rank": 41,
