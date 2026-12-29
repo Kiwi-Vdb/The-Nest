@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798538874,
+  "generatedAt": 1798538887,
   "totalViewers": 1428,
   "totalShinies": 5849744,
   "pageSize": 100,
@@ -147,7 +147,7 @@
     {
       "rank": 29,
       "name": "wholooksform3",
-      "shinies": 37426
+      "shinies": 36926
     },
     {
       "rank": 30,
@@ -291,18 +291,18 @@
     },
     {
       "rank": 58,
+      "name": "goliathmaroof",
+      "shinies": 18386
+    },
+    {
+      "rank": 59,
       "name": "westcanada",
       "shinies": 18348
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "oafsalot",
       "shinies": 18340
-    },
-    {
-      "rank": 60,
-      "name": "goliathmaroof",
-      "shinies": 17886
     },
     {
       "rank": 61,
