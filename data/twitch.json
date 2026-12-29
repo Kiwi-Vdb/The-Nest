@@ -17,19 +17,29 @@
     "gameTime": 0,
     "updatedAt": "2026-11-27T12:12:13Z"
   },
-  "live": true,
-  "viewers": 5,
-  "title": "Local Man Yells At Robots",
-  "gameId": "517109",
-  "gameName": "Beyond All Reason",
-  "gameBoxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/517109_IGDB-285x380.jpg",
-  "startedAt": "2026-12-29T18:04:03Z",
-  "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itsvdb-{width}x{height}.jpg",
+  "live": false,
+  "viewers": 0,
+  "title": "",
+  "gameId": "",
+  "gameName": "",
+  "gameBoxArtUrl": "",
+  "startedAt": "",
+  "thumbnailUrl": "",
   "channel": "itsvdb",
   "twitchUrl": "https://www.twitch.tv/itsVDB",
-  "statusUpdatedAt": 1798574330,
-  "clipsUpdatedAt": 1798489483,
+  "statusUpdatedAt": 1798584644,
+  "clipsUpdatedAt": 1798584645,
   "clips": [
+    {
+      "id": "AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
+      "title": "Bed Bug Drop",
+      "url": "https://www.twitch.tv/itsvdb/clip/AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
+      "embedUrl": "https://clips.twitch.tv/embed?clip=AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cdbd3517-6df1-4ea3-874e-afec385e854c/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "views": 4,
+      "duration": 27.2,
+      "createdAt": "2026-12-29T21:58:45Z"
+    },
     {
       "id": "CrispyScaryQuailCoolStoryBro-PBicWive2wnTm7pr",
       "title": "Top 1% Gameplay",
@@ -69,16 +79,6 @@
       "views": 9,
       "duration": 35.8,
       "createdAt": "2026-11-12T15:16:13Z"
-    },
-    {
-      "id": "HungryManlyPorpoiseNotATK--1SoEulpLYBqX4vI",
-      "title": "First Kill of Season 2",
-      "url": "https://www.twitch.tv/itsvdb/clip/HungryManlyPorpoiseNotATK--1SoEulpLYBqX4vI",
-      "embedUrl": "https://clips.twitch.tv/embed?clip=HungryManlyPorpoiseNotATK--1SoEulpLYBqX4vI",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d6206baf-2511-4373-a315-e870867edc50/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 12,
-      "duration": 28.6,
-      "createdAt": "2026-10-28T02:52:07Z"
     }
   ]
 }
