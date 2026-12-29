@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798571472,
+  "generatedAt": 1798571500,
   "totalViewers": 1439,
-  "totalShinies": 5895842,
+  "totalShinies": 5895042,
   "pageSize": 100,
   "entries": [
     {
@@ -461,28 +461,28 @@
     },
     {
       "rank": 92,
-      "name": "kingjaos",
-      "shinies": 12230
-    },
-    {
-      "rank": 93,
       "name": "ruphin",
       "shinies": 12124
     },
     {
-      "rank": 94,
+      "rank": 93,
       "name": "hexu0x",
       "shinies": 11676
     },
     {
-      "rank": 95,
+      "rank": 94,
       "name": "kazmazel",
       "shinies": 11670
     },
     {
-      "rank": 96,
+      "rank": 95,
       "name": "pauperbanaan",
       "shinies": 11574
+    },
+    {
+      "rank": 96,
+      "name": "kingjaos",
+      "shinies": 11430
     },
     {
       "rank": 97,
