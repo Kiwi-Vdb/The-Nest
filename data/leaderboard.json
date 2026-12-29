@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798545291,
+  "generatedAt": 1798545349,
   "totalViewers": 1435,
-  "totalShinies": 5874872,
+  "totalShinies": 5875356,
   "pageSize": 100,
   "entries": [
     {
@@ -336,23 +336,23 @@
     },
     {
       "rank": 67,
-      "name": "randy_uk",
+      "name": "kingjaos",
       "shinies": 16546
     },
     {
       "rank": 68,
+      "name": "randy_uk",
+      "shinies": 16546
+    },
+    {
+      "rank": 69,
       "name": "goobmilk",
       "shinies": 16428
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "elronoce",
       "shinies": 16304
-    },
-    {
-      "rank": 70,
-      "name": "kingjaos",
-      "shinies": 16062
     },
     {
       "rank": 71,
