@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1798584643,
+  "generatedAt": 1798584708,
   "totalViewers": 1441,
-  "totalShinies": 5902684,
+  "totalShinies": 5903686,
   "pageSize": 100,
   "entries": [
     {
       "rank": 1,
       "name": "bot_kiwi_birb",
-      "shinies": 406010
+      "shinies": 406344
     },
     {
       "rank": 2,
@@ -197,7 +197,7 @@
     {
       "rank": 39,
       "name": "mlem86",
-      "shinies": 27160
+      "shinies": 27494
     },
     {
       "rank": 40,
@@ -486,18 +486,18 @@
     },
     {
       "rank": 97,
+      "name": "jjones666",
+      "shinies": 11310
+    },
+    {
+      "rank": 98,
       "name": "chronicsonic",
       "shinies": 11306
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "literallylilacc",
       "shinies": 11020
-    },
-    {
-      "rank": 99,
-      "name": "jjones666",
-      "shinies": 10976
     },
     {
       "rank": 100,
