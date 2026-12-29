@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798570999,
+  "generated_at": 1798571056,
   "viewers": {
     "000daddyy": {
       "username": "000daddyy",
@@ -16595,10 +16595,10 @@
         }
       ],
       "current_text_effect": {
-        "id": "text-aurora-drift",
-        "name": "Aurora Drift Text",
-        "rarity": "rare",
-        "class_name": "text-aurora-drift"
+        "id": "text-red",
+        "name": "Red Text",
+        "rarity": "common",
+        "class_name": "text-red"
       },
       "loot_boxes_opened": 41,
       "recent_unlocks": [
@@ -18590,7 +18590,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 14530,
+        "balance": 14030,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {

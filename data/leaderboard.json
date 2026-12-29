@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798570999,
+  "generatedAt": 1798571056,
   "totalViewers": 1439,
-  "totalShinies": 5893990,
+  "totalShinies": 5893490,
   "pageSize": 100,
   "entries": [
     {
@@ -376,18 +376,18 @@
     },
     {
       "rank": 75,
-      "name": "kingjaos",
-      "shinies": 14530
-    },
-    {
-      "rank": 76,
       "name": "luxa3t3rna",
       "shinies": 14496
     },
     {
-      "rank": 77,
+      "rank": 76,
       "name": "rowanmorseyt",
       "shinies": 14274
+    },
+    {
+      "rank": 77,
+      "name": "kingjaos",
+      "shinies": 14030
     },
     {
       "rank": 78,
