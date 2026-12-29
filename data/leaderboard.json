@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798545151,
+  "generatedAt": 1798545169,
   "totalViewers": 1435,
-  "totalShinies": 5874672,
+  "totalShinies": 5873872,
   "pageSize": 100,
   "entries": [
     {
@@ -361,23 +361,23 @@
     },
     {
       "rank": 72,
-      "name": "goliathmaroof",
-      "shinies": 15386
-    },
-    {
-      "rank": 73,
       "name": "esebian_",
       "shinies": 15352
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "globe2deag",
       "shinies": 15318
     },
     {
-      "rank": 75,
+      "rank": 74,
       "name": "nightfalldeceit",
       "shinies": 14762
+    },
+    {
+      "rank": 75,
+      "name": "goliathmaroof",
+      "shinies": 14586
     },
     {
       "rank": 76,
