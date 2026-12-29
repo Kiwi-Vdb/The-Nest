@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798541159,
+  "generatedAt": 1798541341,
   "totalViewers": 1429,
-  "totalShinies": 5853604,
+  "totalShinies": 5852804,
   "pageSize": 100,
   "entries": [
     {
@@ -331,33 +331,33 @@
     },
     {
       "rank": 66,
-      "name": "goliathmaroof",
-      "shinies": 16786
-    },
-    {
-      "rank": 67,
       "name": "randy_uk",
       "shinies": 16546
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "goobmilk",
       "shinies": 16428
     },
     {
-      "rank": 69,
+      "rank": 68,
       "name": "steffa92",
       "shinies": 16344
     },
     {
-      "rank": 70,
+      "rank": 69,
       "name": "elronoce",
       "shinies": 16304
     },
     {
-      "rank": 71,
+      "rank": 70,
       "name": "kingjaos",
       "shinies": 16062
+    },
+    {
+      "rank": 71,
+      "name": "goliathmaroof",
+      "shinies": 15986
     },
     {
       "rank": 72,
