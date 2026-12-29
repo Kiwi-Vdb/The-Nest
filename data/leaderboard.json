@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798545646,
+  "generatedAt": 1798545734,
   "totalViewers": 1436,
-  "totalShinies": 5876024,
+  "totalShinies": 5876174,
   "pageSize": 100,
   "entries": [
     {
@@ -791,18 +791,18 @@
     },
     {
       "rank": 158,
+      "name": "fiddler112",
+      "shinies": 7308
+    },
+    {
+      "rank": 159,
       "name": "maratus0612",
       "shinies": 7306
     },
     {
-      "rank": 159,
+      "rank": 160,
       "name": "chickenman6712",
       "shinies": 7242
-    },
-    {
-      "rank": 160,
-      "name": "fiddler112",
-      "shinies": 7158
     },
     {
       "rank": 161,
