@@ -1,7 +1,17 @@
 {
-  "generatedAt": 1798570943,
+  "generatedAt": 1798570999,
   "count": 50,
   "activities": [
+    {
+      "id": "c59d7639cb85c908",
+      "type": "unlock",
+      "who": "kingjaos",
+      "text": "unlocked Red Text",
+      "timestamp": 1798570984,
+      "rarity": "common",
+      "category": "Text Effect",
+      "rewardType": "text effect"
+    },
     {
       "id": "6847937ba81fa0cb",
       "type": "prediction",
@@ -488,16 +498,6 @@
       "timestamp": 1788358590,
       "rarity": "uncommon",
       "category": "Kiwi Wings / Held Objects",
-      "rewardType": "cosmetic"
-    },
-    {
-      "id": "04820383256d0eb0",
-      "type": "unlock",
-      "who": "hunbleeone",
-      "text": "unlocked Hiking Boots",
-      "timestamp": 1788358574,
-      "rarity": "uncommon",
-      "category": "Kiwi Boots / Shoes",
       "rewardType": "cosmetic"
     }
   ]

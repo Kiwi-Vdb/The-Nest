@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798570943,
+  "generated_at": 1798570999,
   "viewers": {
     "000daddyy": {
       "username": "000daddyy",
@@ -18590,7 +18590,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 16530,
+        "balance": 14530,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -18599,16 +18599,33 @@
         "message": "Replaced by Shinies in Kiwi Birb v3.0.0."
       },
       "cosmetics_unlocked": [],
-      "text_effects_unlocked": [],
+      "text_effects_unlocked": [
+        {
+          "id": "text-red",
+          "name": "Red Text",
+          "rarity": "common",
+          "class_name": "text-red",
+          "equip_command": "!equiptext Red"
+        }
+      ],
       "current_text_effect": null,
-      "loot_boxes_opened": 0,
-      "recent_unlocks": [],
+      "loot_boxes_opened": 1,
+      "recent_unlocks": [
+        {
+          "name": "Red Text",
+          "category": "Text Effect",
+          "rarity": "common",
+          "type": "text_effect",
+          "text_effect": "text-red",
+          "timestamp": 1798570984
+        }
+      ],
       "totals": {
         "cosmetics_unlocked": 0,
         "cosmetics_available": 47,
-        "text_effects_unlocked": 0,
+        "text_effects_unlocked": 1,
         "text_effects_available": 25,
-        "recent_unlocks": 0
+        "recent_unlocks": 1
       }
     },
     "kinky_28": {
