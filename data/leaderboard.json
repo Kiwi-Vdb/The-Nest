@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798538577,
+  "generatedAt": 1798538583,
   "totalViewers": 1428,
-  "totalShinies": 5851260,
+  "totalShinies": 5849910,
   "pageSize": 100,
   "entries": [
     {
@@ -266,33 +266,33 @@
     },
     {
       "rank": 53,
-      "name": "goliathmaroof",
-      "shinies": 19736
-    },
-    {
-      "rank": 54,
       "name": "franzdk_",
       "shinies": 19708
     },
     {
-      "rank": 55,
+      "rank": 54,
       "name": "hellzi3",
       "shinies": 19434
     },
     {
-      "rank": 56,
+      "rank": 55,
       "name": "jimmy_norris",
       "shinies": 19424
     },
     {
-      "rank": 57,
+      "rank": 56,
       "name": "streamelements",
       "shinies": 19336
     },
     {
-      "rank": 58,
+      "rank": 57,
       "name": "zoowieke",
       "shinies": 18506
+    },
+    {
+      "rank": 58,
+      "name": "goliathmaroof",
+      "shinies": 18386
     },
     {
       "rank": 59,
