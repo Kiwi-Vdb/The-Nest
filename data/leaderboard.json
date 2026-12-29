@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798570398,
+  "generatedAt": 1798570786,
   "totalViewers": 1439,
-  "totalShinies": 5897656,
+  "totalShinies": 5897156,
   "pageSize": 100,
   "entries": [
     {
@@ -331,18 +331,18 @@
     },
     {
       "rank": 66,
-      "name": "kingjaos",
-      "shinies": 17030
-    },
-    {
-      "rank": 67,
       "name": "tdostalker",
       "shinies": 17024
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "randy_uk",
       "shinies": 16546
+    },
+    {
+      "rank": 68,
+      "name": "kingjaos",
+      "shinies": 16530
     },
     {
       "rank": 69,
