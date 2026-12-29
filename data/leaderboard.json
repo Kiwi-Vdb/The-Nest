@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798571334,
+  "generatedAt": 1798571405,
   "totalViewers": 1439,
-  "totalShinies": 5895024,
+  "totalShinies": 5895358,
   "pageSize": 100,
   "entries": [
     {
@@ -401,18 +401,18 @@
     },
     {
       "rank": 80,
+      "name": "heltoff",
+      "shinies": 13730
+    },
+    {
+      "rank": 81,
       "name": "professor_bar",
       "shinies": 13634
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "warriot",
       "shinies": 13458
-    },
-    {
-      "rank": 82,
-      "name": "heltoff",
-      "shinies": 13396
     },
     {
       "rank": 83,
