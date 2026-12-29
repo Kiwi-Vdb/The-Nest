@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798586561,
+  "generatedAt": 1798586706,
   "totalViewers": 1444,
-  "totalShinies": 5905976,
+  "totalShinies": 5905660,
   "pageSize": 100,
   "entries": [
     {
@@ -481,18 +481,18 @@
     },
     {
       "rank": 96,
-      "name": "kingjaos",
-      "shinies": 11430
-    },
-    {
-      "rank": 97,
       "name": "jjones666",
       "shinies": 11310
     },
     {
-      "rank": 98,
+      "rank": 97,
       "name": "chronicsonic",
       "shinies": 11306
+    },
+    {
+      "rank": 98,
+      "name": "kingjaos",
+      "shinies": 11114
     },
     {
       "rank": 99,
