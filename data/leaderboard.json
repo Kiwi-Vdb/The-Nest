@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798713235,
+  "generatedAt": 1798713597,
   "totalViewers": 1445,
-  "totalShinies": 5917152,
+  "totalShinies": 5916836,
   "pageSize": 100,
   "entries": [
     {
@@ -491,18 +491,18 @@
     },
     {
       "rank": 98,
-      "name": "kingjaos",
-      "shinies": 11114
-    },
-    {
-      "rank": 99,
       "name": "literallylilacc",
       "shinies": 11020
     },
     {
-      "rank": 100,
+      "rank": 99,
       "name": "liarturil",
       "shinies": 10976
+    },
+    {
+      "rank": 100,
+      "name": "kingjaos",
+      "shinies": 10798
     },
     {
       "rank": 101,
