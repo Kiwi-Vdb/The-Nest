@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798718378,
+  "generatedAt": 1798718382,
   "totalViewers": 1470,
-  "totalShinies": 5969170,
+  "totalShinies": 5969504,
   "pageSize": 100,
   "entries": [
     {
@@ -631,28 +631,28 @@
     },
     {
       "rank": 126,
+      "name": "appel_juices",
+      "shinies": 9006
+    },
+    {
+      "rank": 127,
       "name": "daddy_aurora",
       "shinies": 9004
     },
     {
-      "rank": 127,
+      "rank": 128,
       "name": "tjallex",
       "shinies": 9004
     },
     {
-      "rank": 128,
+      "rank": 129,
       "name": "autopilot1337",
       "shinies": 8980
     },
     {
-      "rank": 129,
+      "rank": 130,
       "name": "delfeacylol",
       "shinies": 8808
-    },
-    {
-      "rank": 130,
-      "name": "appel_juices",
-      "shinies": 8672
     },
     {
       "rank": 131,
