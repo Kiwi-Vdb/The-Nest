@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798721472,
+  "generatedAt": 1798721605,
   "totalViewers": 1474,
-  "totalShinies": 5988430,
+  "totalShinies": 5989764,
   "pageSize": 100,
   "entries": [
     {
@@ -466,38 +466,38 @@
     },
     {
       "rank": 93,
+      "name": "goliathmaroof",
+      "shinies": 11970
+    },
+    {
+      "rank": 94,
       "name": "hexu0x",
       "shinies": 11676
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "kazmazel",
       "shinies": 11670
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "pauperbanaan",
       "shinies": 11574
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "chronicsonic",
       "shinies": 11306
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "literallylilacc",
       "shinies": 11020
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "liarturil",
       "shinies": 10976
-    },
-    {
-      "rank": 99,
-      "name": "goliathmaroof",
-      "shinies": 10970
     },
     {
       "rank": 100,
@@ -811,28 +811,28 @@
     },
     {
       "rank": 162,
+      "name": "xflame",
+      "shinies": 7274
+    },
+    {
+      "rank": 163,
       "name": "chickenman6712",
       "shinies": 7242
     },
     {
-      "rank": 163,
+      "rank": 164,
       "name": "chrisgw",
       "shinies": 7156
     },
     {
-      "rank": 164,
+      "rank": 165,
       "name": "thechronographer",
       "shinies": 7122
     },
     {
-      "rank": 165,
+      "rank": 166,
       "name": "ionnerai",
       "shinies": 7006
-    },
-    {
-      "rank": 166,
-      "name": "xflame",
-      "shinies": 6940
     },
     {
       "rank": 167,
