@@ -18,17 +18,17 @@
     "updatedAt": "2026-11-27T12:12:13Z"
   },
   "live": true,
-  "viewers": 7,
-  "title": "Local Man Yells At Robots",
+  "viewers": 0,
+  "title": "Chill Rotato",
   "gameId": "517109",
   "gameName": "Beyond All Reason",
   "gameBoxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/517109_IGDB-285x380.jpg",
-  "startedAt": "2026-12-29T22:50:49Z",
+  "startedAt": "2026-12-31T10:11:43Z",
   "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itsvdb-{width}x{height}.jpg",
   "channel": "itsvdb",
   "twitchUrl": "https://www.twitch.tv/itsVDB",
-  "statusUpdatedAt": 1798589976,
-  "clipsUpdatedAt": 1798584645,
+  "statusUpdatedAt": 1798711920,
+  "clipsUpdatedAt": 1798711921,
   "clips": [
     {
       "id": "AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
@@ -36,7 +36,7 @@
       "url": "https://www.twitch.tv/itsvdb/clip/AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
       "embedUrl": "https://clips.twitch.tv/embed?clip=AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cdbd3517-6df1-4ea3-874e-afec385e854c/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 4,
+      "views": 26,
       "duration": 27.2,
       "createdAt": "2026-12-29T21:58:45Z"
     },
