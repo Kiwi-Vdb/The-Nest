@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798712534,
+  "generatedAt": 1798712853,
   "totalViewers": 1445,
-  "totalShinies": 5916150,
+  "totalShinies": 5916484,
   "pageSize": 100,
   "entries": [
     {
@@ -351,18 +351,18 @@
     },
     {
       "rank": 70,
+      "name": "globe2deag",
+      "shinies": 15652
+    },
+    {
+      "rank": 71,
       "name": "oumuamua_i1",
       "shinies": 15578
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "esebian_",
       "shinies": 15352
-    },
-    {
-      "rank": 72,
-      "name": "globe2deag",
-      "shinies": 15318
     },
     {
       "rank": 73,
