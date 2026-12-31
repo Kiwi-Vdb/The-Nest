@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798721605,
+  "generatedAt": 1798721623,
   "totalViewers": 1474,
-  "totalShinies": 5989764,
+  "totalShinies": 5988964,
   "pageSize": 100,
   "entries": [
     {
@@ -466,28 +466,28 @@
     },
     {
       "rank": 93,
-      "name": "goliathmaroof",
-      "shinies": 11970
-    },
-    {
-      "rank": 94,
       "name": "hexu0x",
       "shinies": 11676
     },
     {
-      "rank": 95,
+      "rank": 94,
       "name": "kazmazel",
       "shinies": 11670
     },
     {
-      "rank": 96,
+      "rank": 95,
       "name": "pauperbanaan",
       "shinies": 11574
     },
     {
-      "rank": 97,
+      "rank": 96,
       "name": "chronicsonic",
       "shinies": 11306
+    },
+    {
+      "rank": 97,
+      "name": "goliathmaroof",
+      "shinies": 11170
     },
     {
       "rank": 98,
