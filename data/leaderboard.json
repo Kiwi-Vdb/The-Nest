@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798718001,
+  "generatedAt": 1798718056,
   "totalViewers": 1470,
-  "totalShinies": 5943152,
+  "totalShinies": 5942352,
   "pageSize": 100,
   "entries": [
     {
@@ -416,33 +416,33 @@
     },
     {
       "rank": 83,
-      "name": "goliathmaroof",
-      "shinies": 13370
-    },
-    {
-      "rank": 84,
       "name": "coffeeconceder",
       "shinies": 13088
     },
     {
-      "rank": 85,
+      "rank": 84,
       "name": "sewer_strutt",
       "shinies": 13010
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "toszii",
       "shinies": 12974
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "iyc2",
       "shinies": 12898
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "finstas",
       "shinies": 12638
+    },
+    {
+      "rank": 88,
+      "name": "goliathmaroof",
+      "shinies": 12570
     },
     {
       "rank": 89,
