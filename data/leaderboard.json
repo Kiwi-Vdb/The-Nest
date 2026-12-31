@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798717485,
+  "generatedAt": 1798717521,
   "totalViewers": 1468,
-  "totalShinies": 5938816,
+  "totalShinies": 5939816,
   "pageSize": 100,
   "entries": [
     {
@@ -261,23 +261,23 @@
     },
     {
       "rank": 52,
+      "name": "zoowieke",
+      "shinies": 20508
+    },
+    {
+      "rank": 53,
       "name": "jermeis7er",
       "shinies": 20344
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "jimmy_norris",
       "shinies": 19908
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "franzdk_",
       "shinies": 19708
-    },
-    {
-      "rank": 55,
-      "name": "zoowieke",
-      "shinies": 19508
     },
     {
       "rank": 56,
