@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1798716378,
+  "generatedAt": 1798716498,
   "active": true,
-  "status": "open",
+  "status": "closed",
   "id": 1798716378,
   "question": "Will VDB Win?",
   "prize": 2000,
   "totalPicks": 0,
   "startedAt": 1798716378,
-  "closedAt": null,
+  "closedAt": 1798716498,
   "options": [
     {
       "label": "yes",
