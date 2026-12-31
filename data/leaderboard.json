@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798723225,
+  "generatedAt": 1798723286,
   "totalViewers": 1477,
-  "totalShinies": 6019170,
+  "totalShinies": 6020170,
   "pageSize": 100,
   "entries": [
     {
@@ -326,18 +326,18 @@
     },
     {
       "rank": 65,
+      "name": "globe2deag",
+      "shinies": 17652
+    },
+    {
+      "rank": 66,
       "name": "dhisame",
       "shinies": 17584
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "tdostalker",
       "shinies": 17024
-    },
-    {
-      "rank": 67,
-      "name": "globe2deag",
-      "shinies": 16652
     },
     {
       "rank": 68,
