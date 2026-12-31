@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798713753,
+  "generatedAt": 1798713918,
   "totalViewers": 1445,
-  "totalShinies": 5916986,
+  "totalShinies": 5916820,
   "pageSize": 100,
   "entries": [
     {
@@ -271,23 +271,23 @@
     },
     {
       "rank": 54,
+      "name": "zoowieke",
+      "shinies": 19508
+    },
+    {
+      "rank": 55,
       "name": "hellzi3",
       "shinies": 19434
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "jimmy_norris",
       "shinies": 19424
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "streamelements",
       "shinies": 19336
-    },
-    {
-      "rank": 57,
-      "name": "zoowieke",
-      "shinies": 19174
     },
     {
       "rank": 58,
@@ -501,48 +501,48 @@
     },
     {
       "rank": 100,
-      "name": "kingjaos",
-      "shinies": 10798
-    },
-    {
-      "rank": 101,
       "name": "01shimbo",
       "shinies": 10676
     },
     {
-      "rank": 102,
+      "rank": 101,
       "name": "swallowbug11",
       "shinies": 10672
     },
     {
-      "rank": 103,
+      "rank": 102,
       "name": "lelalolul",
       "shinies": 10654
     },
     {
-      "rank": 104,
+      "rank": 103,
       "name": "azecthebutcher",
       "shinies": 10604
     },
     {
-      "rank": 105,
+      "rank": 104,
       "name": "sugar_emre",
       "shinies": 10574
     },
     {
-      "rank": 106,
+      "rank": 105,
       "name": "ozyais",
       "shinies": 10348
     },
     {
-      "rank": 107,
+      "rank": 106,
       "name": "skvonchboyz",
       "shinies": 10338
     },
     {
-      "rank": 108,
+      "rank": 107,
       "name": "aidannaut",
       "shinies": 10302
+    },
+    {
+      "rank": 108,
+      "name": "kingjaos",
+      "shinies": 10298
     },
     {
       "rank": 109,
