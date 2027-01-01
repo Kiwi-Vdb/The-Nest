@@ -1,7 +1,17 @@
 {
-  "generatedAt": 1798803601,
+  "generatedAt": 1798803650,
   "count": 50,
   "activities": [
+    {
+      "id": "37829fc1de8fdab2",
+      "type": "unlock",
+      "who": "kirinokirino",
+      "text": "unlocked Portal Text",
+      "timestamp": 1798803647,
+      "rarity": "legendary",
+      "category": "Text Effect",
+      "rewardType": "text effect"
+    },
     {
       "id": "57f960c23f96f42d",
       "type": "unlock",
@@ -489,16 +499,6 @@
       "rarity": "common",
       "category": "Text Effect",
       "rewardType": "text effect"
-    },
-    {
-      "id": "e4518503ca3bf08d",
-      "type": "unlock",
-      "who": "simplygraceful_",
-      "text": "unlocked Santa Hat",
-      "timestamp": 1793092677,
-      "rarity": "common",
-      "category": "Kiwi Hat",
-      "rewardType": "cosmetic"
     }
   ]
 }

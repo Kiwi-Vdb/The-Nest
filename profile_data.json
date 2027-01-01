@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798803600,
+  "generated_at": 1798803650,
   "viewers": {
     "000daddyy": {
       "username": "000daddyy",
@@ -19288,7 +19288,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 9730,
+        "balance": 3230,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -19329,11 +19329,26 @@
           "rarity": "common",
           "class_name": "text-blue",
           "equip_command": "!equiptext Blue"
+        },
+        {
+          "id": "text-portal",
+          "name": "Portal Text",
+          "rarity": "legendary",
+          "class_name": "text-portal",
+          "equip_command": "!equiptext Portal"
         }
       ],
       "current_text_effect": null,
       "loot_boxes_opened": 0,
       "recent_unlocks": [
+        {
+          "name": "Portal Text",
+          "category": "Text Effect",
+          "rarity": "legendary",
+          "type": "text_effect",
+          "text_effect": "text-portal",
+          "timestamp": 1798803647
+        },
         {
           "name": "Magic Wand",
           "category": "Kiwi Wings / Held Objects",
@@ -19349,22 +19364,14 @@
           "type": "cosmetic",
           "text_effect": "",
           "timestamp": 1798803569
-        },
-        {
-          "name": "Blue Beanie",
-          "category": "Kiwi Hat",
-          "rarity": "common",
-          "type": "cosmetic",
-          "text_effect": "",
-          "timestamp": 1798803547
         }
       ],
       "totals": {
         "cosmetics_unlocked": 4,
         "cosmetics_available": 47,
-        "text_effects_unlocked": 1,
+        "text_effects_unlocked": 2,
         "text_effects_available": 25,
-        "recent_unlocks": 5
+        "recent_unlocks": 6
       }
     },
     "kkengineer": {
