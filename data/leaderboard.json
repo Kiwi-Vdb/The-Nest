@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798823239,
+  "generatedAt": 1798823364,
   "totalViewers": 1490,
-  "totalShinies": 6066424,
+  "totalShinies": 6066758,
   "pageSize": 100,
   "entries": [
     {
@@ -706,58 +706,58 @@
     },
     {
       "rank": 141,
+      "name": "issith",
+      "shinies": 8008
+    },
+    {
+      "rank": 142,
       "name": "tarsanon",
       "shinies": 8006
     },
     {
-      "rank": 142,
+      "rank": 143,
       "name": "akkaiiie",
       "shinies": 8004
     },
     {
-      "rank": 143,
+      "rank": 144,
       "name": "arlokken",
       "shinies": 8004
     },
     {
-      "rank": 144,
+      "rank": 145,
       "name": "greekobratko1",
       "shinies": 8004
     },
     {
-      "rank": 145,
+      "rank": 146,
       "name": "vlunom",
       "shinies": 8004
     },
     {
-      "rank": 146,
+      "rank": 147,
       "name": "jimeoren",
       "shinies": 8002
     },
     {
-      "rank": 147,
+      "rank": 148,
       "name": "zhadeoak",
       "shinies": 8002
     },
     {
-      "rank": 148,
+      "rank": 149,
       "name": "revanxfl",
       "shinies": 7972
     },
     {
-      "rank": 149,
+      "rank": 150,
       "name": "mocrami",
       "shinies": 7942
     },
     {
-      "rank": 150,
+      "rank": 151,
       "name": "neugrenade",
       "shinies": 7822
-    },
-    {
-      "rank": 151,
-      "name": "issith",
-      "shinies": 7674
     },
     {
       "rank": 152,
