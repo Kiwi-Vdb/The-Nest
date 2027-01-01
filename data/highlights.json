@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798821649,
+  "generatedAt": 1798821676,
   "rotationGeneratedAt": 1798800214,
   "nextRotationAt": 1798886614,
   "rotationHours": 24,
@@ -24,7 +24,7 @@
       "group": "community",
       "icon": "✦",
       "title": "Community Fortune",
-      "copy": "The flock currently holds 6,062,764 Shinies."
+      "copy": "The flock currently holds 6,061,964 Shinies."
     }
   ]
 }
