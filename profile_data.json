@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798803541,
+  "generated_at": 1798803572,
   "viewers": {
     "000daddyy": {
       "username": "000daddyy",
@@ -19288,7 +19288,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 13930,
+        "balance": 9730,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -19302,6 +19302,18 @@
           "name": "Ice Irises",
           "category": "Kiwi Eye Colour",
           "rarity": "rare"
+        },
+        {
+          "id": "kiwi:hat:pixel-blue-beanie",
+          "name": "Blue Beanie",
+          "category": "Kiwi Hat",
+          "rarity": "common"
+        },
+        {
+          "id": "kiwi:feet:pixel-yellow-flippers",
+          "name": "Yellow Flippers",
+          "category": "Kiwi Boots / Shoes",
+          "rarity": "uncommon"
         }
       ],
       "text_effects_unlocked": [
@@ -19317,20 +19329,36 @@
       "loot_boxes_opened": 0,
       "recent_unlocks": [
         {
-          "name": "Blue Text",
-          "category": "Text Effect",
+          "name": "Yellow Flippers",
+          "category": "Kiwi Boots / Shoes",
+          "rarity": "uncommon",
+          "type": "cosmetic",
+          "text_effect": "",
+          "timestamp": 1798803569
+        },
+        {
+          "name": "Blue Beanie",
+          "category": "Kiwi Hat",
           "rarity": "common",
-          "type": "text_effect",
-          "text_effect": "text-blue",
-          "timestamp": 1798803504
+          "type": "cosmetic",
+          "text_effect": "",
+          "timestamp": 1798803547
+        },
+        {
+          "name": "Ice Irises",
+          "category": "Kiwi Eye Colour",
+          "rarity": "rare",
+          "type": "cosmetic",
+          "text_effect": "",
+          "timestamp": 1798803541
         }
       ],
       "totals": {
-        "cosmetics_unlocked": 1,
+        "cosmetics_unlocked": 3,
         "cosmetics_available": 47,
         "text_effects_unlocked": 1,
         "text_effects_available": 25,
-        "recent_unlocks": 1
+        "recent_unlocks": 4
       }
     },
     "kkengineer": {
