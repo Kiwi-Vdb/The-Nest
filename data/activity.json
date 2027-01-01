@@ -1,7 +1,17 @@
 {
-  "generatedAt": 1798803435,
+  "generatedAt": 1798803507,
   "count": 50,
   "activities": [
+    {
+      "id": "b7be53c5c464b3e1",
+      "type": "unlock",
+      "who": "kirinokirino",
+      "text": "unlocked Blue Text",
+      "timestamp": 1798803504,
+      "rarity": "common",
+      "category": "Text Effect",
+      "rewardType": "text effect"
+    },
     {
       "id": "c59d7639cb85c908",
       "type": "unlock",
@@ -487,16 +497,6 @@
       "text": "unlocked Simple Sword",
       "timestamp": 1788786353,
       "rarity": "rare",
-      "category": "Kiwi Wings / Held Objects",
-      "rewardType": "cosmetic"
-    },
-    {
-      "id": "9ed0c8e22f110d61",
-      "type": "unlock",
-      "who": "hunbleeone",
-      "text": "unlocked Magic Wand",
-      "timestamp": 1788358590,
-      "rarity": "uncommon",
       "category": "Kiwi Wings / Held Objects",
       "rewardType": "cosmetic"
     }
