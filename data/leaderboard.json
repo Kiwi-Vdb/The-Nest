@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798829160,
+  "generatedAt": 1798829271,
   "totalViewers": 1493,
-  "totalShinies": 6095048,
+  "totalShinies": 6095716,
   "pageSize": 100,
   "entries": [
     {
@@ -306,28 +306,28 @@
     },
     {
       "rank": 61,
+      "name": "dhisame",
+      "shinies": 17918
+    },
+    {
+      "rank": 62,
       "name": "zeeburgapm",
       "shinies": 17814
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "bonghits4cthulhu",
       "shinies": 17728
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "steffa92",
       "shinies": 17678
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "12f5b0a",
       "shinies": 17670
-    },
-    {
-      "rank": 65,
-      "name": "dhisame",
-      "shinies": 17584
     },
     {
       "rank": 66,
@@ -441,23 +441,23 @@
     },
     {
       "rank": 88,
+      "name": "jjones666",
+      "shinies": 12644
+    },
+    {
+      "rank": 89,
       "name": "finstas",
       "shinies": 12638
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "blopson",
       "shinies": 12510
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "bartender_11",
       "shinies": 12496
-    },
-    {
-      "rank": 91,
-      "name": "jjones666",
-      "shinies": 12310
     },
     {
       "rank": 92,
