@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798803096,
+  "generatedAt": 1798803106,
   "totalViewers": 1479,
-  "totalShinies": 6036590,
+  "totalShinies": 6036090,
   "pageSize": 100,
   "entries": [
     {
@@ -276,23 +276,23 @@
     },
     {
       "rank": 55,
-      "name": "kirinokirino",
-      "shinies": 19830
-    },
-    {
-      "rank": 56,
       "name": "franzdk_",
       "shinies": 19708
     },
     {
-      "rank": 57,
+      "rank": 56,
       "name": "hellzi3",
       "shinies": 19434
     },
     {
-      "rank": 58,
+      "rank": 57,
       "name": "streamelements",
       "shinies": 19336
+    },
+    {
+      "rank": 58,
+      "name": "kirinokirino",
+      "shinies": 19330
     },
     {
       "rank": 59,
