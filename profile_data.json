@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798803507,
+  "generated_at": 1798803541,
   "viewers": {
     "000daddyy": {
       "username": "000daddyy",
@@ -17836,7 +17836,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 59144,
+        "balance": 59478,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -19288,7 +19288,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 18830,
+        "balance": 13930,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -19296,7 +19296,14 @@
         "label": "Metal",
         "message": "Replaced by Shinies in Kiwi Birb v3.0.0."
       },
-      "cosmetics_unlocked": [],
+      "cosmetics_unlocked": [
+        {
+          "id": "kiwi:eyes:pixel-ice-irises",
+          "name": "Ice Irises",
+          "category": "Kiwi Eye Colour",
+          "rarity": "rare"
+        }
+      ],
       "text_effects_unlocked": [
         {
           "id": "text-blue",
@@ -19319,7 +19326,7 @@
         }
       ],
       "totals": {
-        "cosmetics_unlocked": 0,
+        "cosmetics_unlocked": 1,
         "cosmetics_available": 47,
         "text_effects_unlocked": 1,
         "text_effects_available": 25,
