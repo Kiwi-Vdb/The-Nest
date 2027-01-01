@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798805757,
+  "generatedAt": 1798805762,
   "totalViewers": 1485,
-  "totalShinies": 6041000,
+  "totalShinies": 6041334,
   "pageSize": 100,
   "entries": [
     {
@@ -501,18 +501,18 @@
     },
     {
       "rank": 100,
+      "name": "7voodoodragon",
+      "shinies": 11006
+    },
+    {
+      "rank": 101,
       "name": "liarturil",
       "shinies": 10976
     },
     {
-      "rank": 101,
+      "rank": 102,
       "name": "01shimbo",
       "shinies": 10676
-    },
-    {
-      "rank": 102,
-      "name": "7voodoodragon",
-      "shinies": 10672
     },
     {
       "rank": 103,
