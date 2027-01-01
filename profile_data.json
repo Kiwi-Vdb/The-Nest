@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798801156,
+  "generated_at": 1798801241,
   "viewers": {
     "000daddyy": {
       "username": "000daddyy",
@@ -17167,10 +17167,10 @@
         }
       ],
       "current_text_effect": {
-        "id": "text-red",
-        "name": "Red Text",
+        "id": "text-blue",
+        "name": "Blue Text",
         "rarity": "common",
-        "class_name": "text-red"
+        "class_name": "text-blue"
       },
       "loot_boxes_opened": 41,
       "recent_unlocks": [
