@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798821546,
+  "generatedAt": 1798821570,
   "totalViewers": 1489,
-  "totalShinies": 6062096,
+  "totalShinies": 6062730,
   "pageSize": 100,
   "entries": [
     {
@@ -206,18 +206,18 @@
     },
     {
       "rank": 41,
+      "name": "pownage227",
+      "shinies": 26404
+    },
+    {
+      "rank": 42,
       "name": "tallerofin",
       "shinies": 26226
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "zzzzzvh",
       "shinies": 26016
-    },
-    {
-      "rank": 43,
-      "name": "pownage227",
-      "shinies": 25920
     },
     {
       "rank": 44,
@@ -591,13 +591,13 @@
     },
     {
       "rank": 118,
-      "name": "itsfuntolose",
-      "shinies": 9622
+      "name": "kingjaos",
+      "shinies": 9666
     },
     {
       "rank": 119,
-      "name": "kingjaos",
-      "shinies": 9516
+      "name": "itsfuntolose",
+      "shinies": 9622
     },
     {
       "rank": 120,
