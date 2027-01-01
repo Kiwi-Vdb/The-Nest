@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798803572,
+  "generated_at": 1798803600,
   "viewers": {
     "000daddyy": {
       "username": "000daddyy",
@@ -1072,7 +1072,7 @@
       "shinies": {
         "available": true,
         "label": "Shinies",
-        "balance": 2668,
+        "balance": 3002,
         "message": "Kiwi Birb-owned viewer currency."
       },
       "metal": {
@@ -19310,6 +19310,12 @@
           "rarity": "common"
         },
         {
+          "id": "kiwi:wings:pixel-magic-wand",
+          "name": "Magic Wand",
+          "category": "Kiwi Wings / Held Objects",
+          "rarity": "uncommon"
+        },
+        {
           "id": "kiwi:feet:pixel-yellow-flippers",
           "name": "Yellow Flippers",
           "category": "Kiwi Boots / Shoes",
@@ -19329,6 +19335,14 @@
       "loot_boxes_opened": 0,
       "recent_unlocks": [
         {
+          "name": "Magic Wand",
+          "category": "Kiwi Wings / Held Objects",
+          "rarity": "uncommon",
+          "type": "cosmetic",
+          "text_effect": "",
+          "timestamp": 1798803575
+        },
+        {
           "name": "Yellow Flippers",
           "category": "Kiwi Boots / Shoes",
           "rarity": "uncommon",
@@ -19343,22 +19357,14 @@
           "type": "cosmetic",
           "text_effect": "",
           "timestamp": 1798803547
-        },
-        {
-          "name": "Ice Irises",
-          "category": "Kiwi Eye Colour",
-          "rarity": "rare",
-          "type": "cosmetic",
-          "text_effect": "",
-          "timestamp": 1798803541
         }
       ],
       "totals": {
-        "cosmetics_unlocked": 3,
+        "cosmetics_unlocked": 4,
         "cosmetics_available": 47,
         "text_effects_unlocked": 1,
         "text_effects_available": 25,
-        "recent_unlocks": 4
+        "recent_unlocks": 5
       }
     },
     "kkengineer": {
