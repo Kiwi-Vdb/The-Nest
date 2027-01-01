@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798805900,
+  "generatedAt": 1798806048,
   "totalViewers": 1485,
-  "totalShinies": 6050836,
+  "totalShinies": 6050520,
   "pageSize": 100,
   "entries": [
     {
@@ -556,18 +556,18 @@
     },
     {
       "rank": 111,
-      "name": "kingjaos",
-      "shinies": 10298
-    },
-    {
-      "rank": 112,
       "name": "jadedkross",
       "shinies": 10058
     },
     {
-      "rank": 113,
+      "rank": 112,
       "name": "appel_juices",
       "shinies": 10006
+    },
+    {
+      "rank": 113,
+      "name": "kingjaos",
+      "shinies": 9982
     },
     {
       "rank": 114,
