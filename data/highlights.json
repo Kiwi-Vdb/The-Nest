@@ -1,30 +1,30 @@
 {
-  "generatedAt": 1798724249,
-  "rotationGeneratedAt": 1798711919,
-  "nextRotationAt": 1798798319,
+  "generatedAt": 1798800214,
+  "rotationGeneratedAt": 1798800214,
+  "nextRotationAt": 1798886614,
   "rotationHours": 24,
   "cooldownHours": 48,
   "highlights": [
     {
-      "category": "largest_balance",
+      "category": "collection_champion",
       "group": "viewer",
-      "icon": "✦",
-      "title": "Shiny Hoarder",
-      "copy": "bot_kiwi_birb leads the flock with 410,678 Shinies."
+      "icon": "♛",
+      "title": "Nest Collector",
+      "copy": "itsvdb owns 68 cosmetics and text effects."
     },
     {
-      "category": "latest_unlock",
+      "category": "biggest_prediction_prize",
       "group": "event",
-      "icon": "✧",
-      "title": "Fresh Unlock",
-      "copy": "kingjaos unlocked Red Text (Common)."
+      "icon": "✓",
+      "title": "Biggest Prediction Prize",
+      "copy": "4 viewers won 69,000 Shinies each on “Will the VDB build pay off?”."
     },
     {
-      "category": "community_loot_boxes",
+      "category": "community_shiny_total",
       "group": "community",
-      "icon": "◇",
-      "title": "Boxes Opened",
-      "copy": "The community has opened 110 loot boxes."
+      "icon": "✦",
+      "title": "Community Fortune",
+      "copy": "The flock currently holds 6,027,524 Shinies."
     }
   ]
 }
