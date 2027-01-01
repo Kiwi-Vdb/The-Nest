@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798821570,
+  "generatedAt": 1798821589,
   "totalViewers": 1489,
-  "totalShinies": 6062730,
+  "totalShinies": 6062430,
   "pageSize": 100,
   "entries": [
     {
@@ -591,13 +591,13 @@
     },
     {
       "rank": 118,
-      "name": "kingjaos",
-      "shinies": 9666
+      "name": "itsfuntolose",
+      "shinies": 9622
     },
     {
       "rank": 119,
-      "name": "itsfuntolose",
-      "shinies": 9622
+      "name": "kingjaos",
+      "shinies": 9366
     },
     {
       "rank": 120,
