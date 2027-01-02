@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798887156,
+  "generatedAt": 1798887284,
   "totalViewers": 1532,
-  "totalShinies": 6365206,
+  "totalShinies": 6365874,
   "pageSize": 100,
   "entries": [
     {
@@ -237,7 +237,7 @@
     {
       "rank": 47,
       "name": "ruwetuin",
-      "shinies": 24498
+      "shinies": 24832
     },
     {
       "rank": 48,
@@ -521,23 +521,23 @@
     },
     {
       "rank": 104,
+      "name": "tienhai912",
+      "shinies": 11346
+    },
+    {
+      "rank": 105,
       "name": "liarturil",
       "shinies": 11310
     },
     {
-      "rank": 105,
+      "rank": 106,
       "name": "chronicsonic",
       "shinies": 11306
     },
     {
-      "rank": 106,
+      "rank": 107,
       "name": "literallylilacc",
       "shinies": 11020
-    },
-    {
-      "rank": 107,
-      "name": "tienhai912",
-      "shinies": 11012
     },
     {
       "rank": 108,
