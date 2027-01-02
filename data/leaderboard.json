@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798900263,
+  "generatedAt": 1798900563,
   "totalViewers": 1543,
-  "totalShinies": 6543442,
+  "totalShinies": 6544442,
   "pageSize": 100,
   "entries": [
     {
@@ -356,28 +356,28 @@
     },
     {
       "rank": 71,
+      "name": "itsfuntolose",
+      "shinies": 17290
+    },
+    {
+      "rank": 72,
       "name": "cheeky_zoey",
       "shinies": 16672
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "randy_uk",
       "shinies": 16546
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "goobmilk",
       "shinies": 16428
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "elronoce",
       "shinies": 16304
-    },
-    {
-      "rank": 75,
-      "name": "itsfuntolose",
-      "shinies": 16290
     },
     {
       "rank": 76,
