@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798874217,
+  "generatedAt": 1798874283,
   "totalViewers": 1521,
-  "totalShinies": 6188390,
+  "totalShinies": 6189390,
   "pageSize": 100,
   "entries": [
     {
@@ -61,18 +61,18 @@
     },
     {
       "rank": 12,
+      "name": "jigglyjake22",
+      "shinies": 61146
+    },
+    {
+      "rank": 13,
       "name": "itsvdb",
       "shinies": 60800
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "hobbitsenlive",
       "shinies": 60360
-    },
-    {
-      "rank": 14,
-      "name": "jigglyjake22",
-      "shinies": 60146
     },
     {
       "rank": 15,
