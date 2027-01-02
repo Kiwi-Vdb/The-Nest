@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798870176,
+  "generatedAt": 1798870179,
   "totalViewers": 1518,
-  "totalShinies": 6137950,
+  "totalShinies": 6138100,
   "pageSize": 100,
   "entries": [
     {
@@ -2586,33 +2586,33 @@
     },
     {
       "rank": 517,
+      "name": "crimsco",
+      "shinies": 1936
+    },
+    {
+      "rank": 518,
       "name": "clubsguard",
       "shinies": 1820
     },
     {
-      "rank": 518,
+      "rank": 519,
       "name": "denturion",
       "shinies": 1818
     },
     {
-      "rank": 519,
+      "rank": 520,
       "name": "error429x",
       "shinies": 1818
     },
     {
-      "rank": 520,
+      "rank": 521,
       "name": "neopixel141",
       "shinies": 1818
     },
     {
-      "rank": 521,
+      "rank": 522,
       "name": "uniderp",
       "shinies": 1818
-    },
-    {
-      "rank": 522,
-      "name": "crimsco",
-      "shinies": 1786
     },
     {
       "rank": 523,
