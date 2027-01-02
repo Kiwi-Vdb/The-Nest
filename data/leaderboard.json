@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798880587,
+  "generatedAt": 1798880640,
   "totalViewers": 1526,
-  "totalShinies": 6256978,
+  "totalShinies": 6257978,
   "pageSize": 100,
   "entries": [
     {
@@ -371,28 +371,28 @@
     },
     {
       "rank": 74,
+      "name": "daddy_aurora",
+      "shinies": 15124
+    },
+    {
+      "rank": 75,
       "name": "luxa3t3rna",
       "shinies": 14830
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "nightfalldeceit",
       "shinies": 14762
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "rowanmorseyt",
       "shinies": 14274
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "heltoff",
       "shinies": 14214
-    },
-    {
-      "rank": 78,
-      "name": "daddy_aurora",
-      "shinies": 14124
     },
     {
       "rank": 79,
