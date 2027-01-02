@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798895516,
+  "generatedAt": 1798895708,
   "totalViewers": 1538,
-  "totalShinies": 6462028,
+  "totalShinies": 6462362,
   "pageSize": 100,
   "entries": [
     {
@@ -701,18 +701,18 @@
     },
     {
       "rank": 140,
+      "name": "fiddler112",
+      "shinies": 8976
+    },
+    {
+      "rank": 141,
       "name": "delfeacylol",
       "shinies": 8808
     },
     {
-      "rank": 141,
+      "rank": 142,
       "name": "makemake222",
       "shinies": 8670
-    },
-    {
-      "rank": 142,
-      "name": "fiddler112",
-      "shinies": 8642
     },
     {
       "rank": 143,
