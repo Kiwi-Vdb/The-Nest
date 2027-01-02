@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798872019,
+  "generatedAt": 1798872870,
   "totalViewers": 1520,
-  "totalShinies": 6142088,
+  "totalShinies": 6142422,
   "pageSize": 100,
   "entries": [
     {
@@ -766,28 +766,28 @@
     },
     {
       "rank": 153,
+      "name": "serendipitous_liquidator",
+      "shinies": 7912
+    },
+    {
+      "rank": 154,
       "name": "neugrenade",
       "shinies": 7822
     },
     {
-      "rank": 154,
+      "rank": 155,
       "name": "blodir",
       "shinies": 7670
     },
     {
-      "rank": 155,
+      "rank": 156,
       "name": "markus_franz",
       "shinies": 7668
     },
     {
-      "rank": 156,
+      "rank": 157,
       "name": "victorxii",
       "shinies": 7606
-    },
-    {
-      "rank": 157,
-      "name": "serendipitous_liquidator",
-      "shinies": 7578
     },
     {
       "rank": 158,
