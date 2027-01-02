@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798881959,
+  "generatedAt": 1798881991,
   "totalViewers": 1528,
-  "totalShinies": 6297326,
+  "totalShinies": 6300332,
   "pageSize": 100,
   "entries": [
     {
@@ -211,13 +211,13 @@
     },
     {
       "rank": 42,
-      "name": "snoopa_aoe",
-      "shinies": 27346
+      "name": "jimmy_norris",
+      "shinies": 27396
     },
     {
       "rank": 43,
-      "name": "jimmy_norris",
-      "shinies": 27062
+      "name": "snoopa_aoe",
+      "shinies": 27346
     },
     {
       "rank": 44,
@@ -481,18 +481,18 @@
     },
     {
       "rank": 96,
+      "name": "itsfuntolose",
+      "shinies": 12290
+    },
+    {
+      "rank": 97,
       "name": "florio_bar",
       "shinies": 12272
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "kingbenjai21",
       "shinies": 12004
-    },
-    {
-      "rank": 98,
-      "name": "itsfuntolose",
-      "shinies": 11956
     },
     {
       "rank": 99,
@@ -681,48 +681,48 @@
     },
     {
       "rank": 136,
+      "name": "iherring",
+      "shinies": 8486
+    },
+    {
+      "rank": 137,
       "name": "breeefty83",
       "shinies": 8484
     },
     {
-      "rank": 137,
+      "rank": 138,
       "name": "sterling_victor5",
       "shinies": 8484
     },
     {
-      "rank": 138,
+      "rank": 139,
       "name": "meowcatmeowmeowcat",
       "shinies": 8430
     },
     {
-      "rank": 139,
+      "rank": 140,
       "name": "d_roi_d",
       "shinies": 8338
     },
     {
-      "rank": 140,
+      "rank": 141,
       "name": "vlunom",
       "shinies": 8338
     },
     {
-      "rank": 141,
+      "rank": 142,
       "name": "the_electron97",
       "shinies": 8160
     },
     {
-      "rank": 142,
+      "rank": 143,
       "name": "evohunz",
       "shinies": 8158
     },
     {
-      "rank": 143,
+      "rank": 144,
       "name": "philaeux",
       "shinies": 8156
-    },
-    {
-      "rank": 144,
-      "name": "iherring",
-      "shinies": 8152
     },
     {
       "rank": 145,
@@ -981,62 +981,62 @@
     },
     {
       "rank": 196,
+      "name": "hukuando",
+      "shinies": 6004
+    },
+    {
+      "rank": 197,
       "name": "pixel66tb",
       "shinies": 6002
     },
     {
-      "rank": 197,
+      "rank": 198,
       "name": "kotaotake",
       "shinies": 5988
     },
     {
-      "rank": 198,
+      "rank": 199,
       "name": "statesector",
       "shinies": 5822
     },
     {
-      "rank": 199,
+      "rank": 200,
       "name": "alissathebee",
       "shinies": 5820
     },
     {
-      "rank": 200,
+      "rank": 201,
       "name": "timonviper",
       "shinies": 5818
     },
     {
-      "rank": 201,
+      "rank": 202,
       "name": "ainzishere",
       "shinies": 5672
     },
     {
-      "rank": 202,
+      "rank": 203,
       "name": "chrescerya",
       "shinies": 5672
     },
     {
-      "rank": 203,
+      "rank": 204,
       "name": "oss76",
       "shinies": 5672
     },
     {
-      "rank": 204,
+      "rank": 205,
       "name": "raynyak",
       "shinies": 5672
     },
     {
-      "rank": 205,
+      "rank": 206,
       "name": "charchar42069",
       "shinies": 5670
     },
     {
-      "rank": 206,
-      "name": "domotherussian",
-      "shinies": 5670
-    },
-    {
       "rank": 207,
-      "name": "hukuando",
+      "name": "domotherussian",
       "shinies": 5670
     },
     {
@@ -1456,257 +1456,257 @@
     },
     {
       "rank": 291,
-      "name": "slip_trick",
+      "name": "inferanyx",
       "shinies": 4002
     },
     {
       "rank": 292,
-      "name": "tykij",
+      "name": "slip_trick",
       "shinies": 4002
     },
     {
       "rank": 293,
+      "name": "tykij",
+      "shinies": 4002
+    },
+    {
+      "rank": 294,
       "name": "bcauseimbatbean",
       "shinies": 3820
     },
     {
-      "rank": 294,
+      "rank": 295,
       "name": "thib_sss",
       "shinies": 3674
     },
     {
-      "rank": 295,
+      "rank": 296,
       "name": "eb1ann",
       "shinies": 3672
     },
     {
-      "rank": 296,
+      "rank": 297,
       "name": "pentry97",
       "shinies": 3672
     },
     {
-      "rank": 297,
+      "rank": 298,
       "name": "spacepirate_",
       "shinies": 3672
     },
     {
-      "rank": 298,
+      "rank": 299,
       "name": "akh_seth",
       "shinies": 3670
     },
     {
-      "rank": 299,
+      "rank": 300,
       "name": "kellanved07",
       "shinies": 3670
     },
     {
-      "rank": 300,
+      "rank": 301,
       "name": "tautaure",
       "shinies": 3670
     },
     {
-      "rank": 301,
+      "rank": 302,
       "name": "alanvh13",
       "shinies": 3668
     },
     {
-      "rank": 302,
+      "rank": 303,
       "name": "alfons2357",
       "shinies": 3668
     },
     {
-      "rank": 303,
+      "rank": 304,
       "name": "bozzola155",
       "shinies": 3668
     },
     {
-      "rank": 304,
+      "rank": 305,
       "name": "dadthegreedgamer",
       "shinies": 3668
     },
     {
-      "rank": 305,
+      "rank": 306,
       "name": "dudekbronzebeard",
       "shinies": 3668
     },
     {
-      "rank": 306,
+      "rank": 307,
       "name": "getto_bob",
       "shinies": 3668
     },
     {
-      "rank": 307,
-      "name": "idlefool",
-      "shinies": 3668
-    },
-    {
       "rank": 308,
-      "name": "inferanyx",
+      "name": "hans_ssss",
       "shinies": 3668
     },
     {
       "rank": 309,
-      "name": "jlozm22",
+      "name": "hcgmg",
       "shinies": 3668
     },
     {
       "rank": 310,
-      "name": "naobie_max_hrtmt",
+      "name": "idlefool",
       "shinies": 3668
     },
     {
       "rank": 311,
-      "name": "racefreak_de",
+      "name": "jacobsnak",
       "shinies": 3668
     },
     {
       "rank": 312,
-      "name": "skipp2skipp",
+      "name": "jlozm22",
       "shinies": 3668
     },
     {
       "rank": 313,
-      "name": "ubkqs41",
+      "name": "naobie_max_hrtmt",
       "shinies": 3668
     },
     {
       "rank": 314,
-      "name": "ultimodealer",
+      "name": "racefreak_de",
       "shinies": 3668
     },
     {
       "rank": 315,
+      "name": "skipp2skipp",
+      "shinies": 3668
+    },
+    {
+      "rank": 316,
+      "name": "ubkqs41",
+      "shinies": 3668
+    },
+    {
+      "rank": 317,
+      "name": "ultimodealer",
+      "shinies": 3668
+    },
+    {
+      "rank": 318,
       "name": "h0rsek",
       "shinies": 3652
     },
     {
-      "rank": 316,
+      "rank": 319,
       "name": "zelderoth",
       "shinies": 3606
     },
     {
-      "rank": 317,
+      "rank": 320,
       "name": "random_dutchgamer",
       "shinies": 3488
     },
     {
-      "rank": 318,
+      "rank": 321,
       "name": "refusetolearn",
       "shinies": 3488
     },
     {
-      "rank": 319,
+      "rank": 322,
       "name": "derifier",
       "shinies": 3486
     },
     {
-      "rank": 320,
+      "rank": 323,
       "name": "quaef",
       "shinies": 3486
     },
     {
-      "rank": 321,
+      "rank": 324,
       "name": "hasinfefa",
       "shinies": 3454
     },
     {
-      "rank": 322,
+      "rank": 325,
       "name": "itsreetzweet",
       "shinies": 3454
     },
     {
-      "rank": 323,
+      "rank": 326,
       "name": "baniekv12",
       "shinies": 3340
     },
     {
-      "rank": 324,
+      "rank": 327,
       "name": "rage_bacon",
       "shinies": 3340
     },
     {
-      "rank": 325,
+      "rank": 328,
       "name": "archimeleon",
       "shinies": 3338
     },
     {
-      "rank": 326,
+      "rank": 329,
       "name": "fatedduelistbar",
       "shinies": 3338
     },
     {
-      "rank": 327,
+      "rank": 330,
       "name": "tarsanon2024",
       "shinies": 3338
     },
     {
-      "rank": 328,
+      "rank": 331,
       "name": "alalahka",
       "shinies": 3336
     },
     {
-      "rank": 329,
+      "rank": 332,
       "name": "bugsbunny1988",
       "shinies": 3336
     },
     {
-      "rank": 330,
+      "rank": 333,
       "name": "deeevud",
       "shinies": 3336
     },
     {
-      "rank": 331,
+      "rank": 334,
       "name": "eeepepeeee",
       "shinies": 3336
     },
     {
-      "rank": 332,
+      "rank": 335,
       "name": "m0ndred",
       "shinies": 3336
     },
     {
-      "rank": 333,
+      "rank": 336,
       "name": "mr_mabachi",
       "shinies": 3336
     },
     {
-      "rank": 334,
+      "rank": 337,
       "name": "nextgens1",
       "shinies": 3336
     },
     {
-      "rank": 335,
+      "rank": 338,
       "name": "pure_pain",
       "shinies": 3336
     },
     {
-      "rank": 336,
+      "rank": 339,
       "name": "some1rand0m",
       "shinies": 3336
     },
     {
-      "rank": 337,
+      "rank": 340,
       "name": "elijahbrowelle",
       "shinies": 3334
     },
     {
-      "rank": 338,
-      "name": "gvrxs05",
-      "shinies": 3334
-    },
-    {
-      "rank": 339,
-      "name": "hans_ssss",
-      "shinies": 3334
-    },
-    {
-      "rank": 340,
-      "name": "hcgmg",
-      "shinies": 3334
-    },
-    {
       "rank": 341,
-      "name": "jacobsnak",
+      "name": "gvrxs05",
       "shinies": 3334
     },
     {
@@ -2891,447 +2891,447 @@
     },
     {
       "rank": 578,
-      "name": "imlordphantom",
+      "name": "imamuffinlol_",
       "shinies": 1668
     },
     {
       "rank": 579,
-      "name": "jaken98",
+      "name": "imlordphantom",
       "shinies": 1668
     },
     {
       "rank": 580,
-      "name": "kdyow75",
+      "name": "jaken98",
       "shinies": 1668
     },
     {
       "rank": 581,
-      "name": "ktghz51",
+      "name": "kdyow75",
       "shinies": 1668
     },
     {
       "rank": 582,
-      "name": "lilltiger",
+      "name": "ktghz51",
       "shinies": 1668
     },
     {
       "rank": 583,
-      "name": "lll_cookie_lll",
+      "name": "lilltiger",
       "shinies": 1668
     },
     {
       "rank": 584,
-      "name": "lostisen",
+      "name": "lll_cookie_lll",
       "shinies": 1668
     },
     {
       "rank": 585,
-      "name": "michaleosd",
+      "name": "lostisen",
       "shinies": 1668
     },
     {
       "rank": 586,
-      "name": "mrolli90",
+      "name": "michaleosd",
       "shinies": 1668
     },
     {
       "rank": 587,
-      "name": "nmkuy86",
+      "name": "mrolli90",
       "shinies": 1668
     },
     {
       "rank": 588,
-      "name": "nyrdq64",
+      "name": "nmkuy86",
       "shinies": 1668
     },
     {
       "rank": 589,
-      "name": "pr4y___",
+      "name": "nyrdq64",
       "shinies": 1668
     },
     {
       "rank": 590,
-      "name": "pt171",
+      "name": "pr4y___",
       "shinies": 1668
     },
     {
       "rank": 591,
-      "name": "radedx",
+      "name": "pt171",
       "shinies": 1668
     },
     {
       "rank": 592,
-      "name": "revan2351",
+      "name": "radedx",
       "shinies": 1668
     },
     {
       "rank": 593,
-      "name": "scqbg72",
+      "name": "revan2351",
       "shinies": 1668
     },
     {
       "rank": 594,
-      "name": "seceu55",
+      "name": "scqbg72",
       "shinies": 1668
     },
     {
       "rank": 595,
-      "name": "shen096",
+      "name": "seceu55",
       "shinies": 1668
     },
     {
       "rank": 596,
-      "name": "staticlivettv",
+      "name": "shen096",
       "shinies": 1668
     },
     {
       "rank": 597,
-      "name": "summietje",
+      "name": "staticlivettv",
       "shinies": 1668
     },
     {
       "rank": 598,
-      "name": "vihzc32",
+      "name": "summietje",
       "shinies": 1668
     },
     {
       "rank": 599,
-      "name": "wimples193",
+      "name": "vihzc32",
       "shinies": 1668
     },
     {
       "rank": 600,
-      "name": "zarrom",
+      "name": "wimples193",
       "shinies": 1668
     },
     {
       "rank": 601,
-      "name": "zenzos",
+      "name": "zarrom",
       "shinies": 1668
     },
     {
       "rank": 602,
+      "name": "zenzos",
+      "shinies": 1668
+    },
+    {
+      "rank": 603,
       "name": "broccolidoc",
       "shinies": 1486
     },
     {
-      "rank": 603,
+      "rank": 604,
       "name": "kopiewelt",
       "shinies": 1486
     },
     {
-      "rank": 604,
+      "rank": 605,
       "name": "laskdfe",
       "shinies": 1486
     },
     {
-      "rank": 605,
+      "rank": 606,
       "name": "leyline_leila",
       "shinies": 1486
     },
     {
-      "rank": 606,
+      "rank": 607,
       "name": "raikohh",
       "shinies": 1486
     },
     {
-      "rank": 607,
+      "rank": 608,
       "name": "aguygamin",
       "shinies": 1484
     },
     {
-      "rank": 608,
+      "rank": 609,
       "name": "jacudibu",
       "shinies": 1484
     },
     {
-      "rank": 609,
+      "rank": 610,
       "name": "kotercillo",
       "shinies": 1484
     },
     {
-      "rank": 610,
+      "rank": 611,
       "name": "kryzul_live",
       "shinies": 1484
     },
     {
-      "rank": 611,
+      "rank": 612,
       "name": "l_shepherd",
       "shinies": 1484
     },
     {
-      "rank": 612,
+      "rank": 613,
       "name": "luca1111l",
       "shinies": 1484
     },
     {
-      "rank": 613,
+      "rank": 614,
       "name": "reerory",
       "shinies": 1484
     },
     {
-      "rank": 614,
+      "rank": 615,
       "name": "vikasnepard",
       "shinies": 1484
     },
     {
-      "rank": 615,
+      "rank": 616,
       "name": "tyguybar",
       "shinies": 1456
     },
     {
-      "rank": 616,
+      "rank": 617,
       "name": "alpenrebell88",
       "shinies": 1336
     },
     {
-      "rank": 617,
+      "rank": 618,
       "name": "annadrama322",
       "shinies": 1336
     },
     {
-      "rank": 618,
+      "rank": 619,
       "name": "baeelee_",
       "shinies": 1336
     },
     {
-      "rank": 619,
+      "rank": 620,
       "name": "barx137",
       "shinies": 1336
     },
     {
-      "rank": 620,
+      "rank": 621,
       "name": "boomnight2",
       "shinies": 1336
     },
     {
-      "rank": 621,
+      "rank": 622,
       "name": "bpowder2",
       "shinies": 1336
     },
     {
-      "rank": 622,
+      "rank": 623,
       "name": "brandyace",
       "shinies": 1336
     },
     {
-      "rank": 623,
+      "rank": 624,
       "name": "dr41n",
       "shinies": 1336
     },
     {
-      "rank": 624,
+      "rank": 625,
       "name": "ebolavms2",
       "shinies": 1336
     },
     {
-      "rank": 625,
+      "rank": 626,
       "name": "giedss",
       "shinies": 1336
     },
     {
-      "rank": 626,
+      "rank": 627,
       "name": "krazed333",
       "shinies": 1336
     },
     {
-      "rank": 627,
+      "rank": 628,
       "name": "lazur11",
       "shinies": 1336
     },
     {
-      "rank": 628,
+      "rank": 629,
       "name": "lethalmaster1",
       "shinies": 1336
     },
     {
-      "rank": 629,
+      "rank": 630,
       "name": "marcvs2212",
       "shinies": 1336
     },
     {
-      "rank": 630,
+      "rank": 631,
       "name": "nightmaregirlyy",
       "shinies": 1336
     },
     {
-      "rank": 631,
+      "rank": 632,
       "name": "papasmurftv",
       "shinies": 1336
     },
     {
-      "rank": 632,
+      "rank": 633,
       "name": "pihosh",
       "shinies": 1336
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "rayknox01",
       "shinies": 1336
     },
     {
-      "rank": 634,
+      "rank": 635,
       "name": "redwherebear",
       "shinies": 1336
     },
     {
-      "rank": 635,
+      "rank": 636,
       "name": "reenish",
       "shinies": 1336
     },
     {
-      "rank": 636,
+      "rank": 637,
       "name": "snack_rat",
       "shinies": 1336
     },
     {
-      "rank": 637,
+      "rank": 638,
       "name": "stuntiebaby",
       "shinies": 1336
     },
     {
-      "rank": 638,
+      "rank": 639,
       "name": "timmm963",
       "shinies": 1336
     },
     {
-      "rank": 639,
+      "rank": 640,
       "name": "ucatcafe",
       "shinies": 1336
     },
     {
-      "rank": 640,
+      "rank": 641,
       "name": "viral_lp",
       "shinies": 1336
     },
     {
-      "rank": 641,
+      "rank": 642,
       "name": "artthie",
       "shinies": 1334
     },
     {
-      "rank": 642,
+      "rank": 643,
       "name": "artyxerxes",
       "shinies": 1334
     },
     {
-      "rank": 643,
+      "rank": 644,
       "name": "baconclassic",
       "shinies": 1334
     },
     {
-      "rank": 644,
+      "rank": 645,
       "name": "blacktar16",
       "shinies": 1334
     },
     {
-      "rank": 645,
+      "rank": 646,
       "name": "bradstein1",
       "shinies": 1334
     },
     {
-      "rank": 646,
+      "rank": 647,
       "name": "c0mmandos",
       "shinies": 1334
     },
     {
-      "rank": 647,
+      "rank": 648,
       "name": "caius_cosades2",
       "shinies": 1334
     },
     {
-      "rank": 648,
+      "rank": 649,
       "name": "cjdxe87",
       "shinies": 1334
     },
     {
-      "rank": 649,
+      "rank": 650,
       "name": "daywalkerzyx",
       "shinies": 1334
     },
     {
-      "rank": 650,
+      "rank": 651,
       "name": "diehllane",
       "shinies": 1334
     },
     {
-      "rank": 651,
+      "rank": 652,
       "name": "dixanric",
       "shinies": 1334
     },
     {
-      "rank": 652,
+      "rank": 653,
       "name": "eberk",
       "shinies": 1334
     },
     {
-      "rank": 653,
+      "rank": 654,
       "name": "edjw",
       "shinies": 1334
     },
     {
-      "rank": 654,
+      "rank": 655,
       "name": "eulrv10",
       "shinies": 1334
     },
     {
-      "rank": 655,
+      "rank": 656,
       "name": "fatracoonz",
       "shinies": 1334
     },
     {
-      "rank": 656,
+      "rank": 657,
       "name": "freezer1166",
       "shinies": 1334
     },
     {
-      "rank": 657,
+      "rank": 658,
       "name": "frighten333333",
       "shinies": 1334
     },
     {
-      "rank": 658,
+      "rank": 659,
       "name": "gendo666",
       "shinies": 1334
     },
     {
-      "rank": 659,
+      "rank": 660,
       "name": "gipsydanger22",
       "shinies": 1334
     },
     {
-      "rank": 660,
+      "rank": 661,
       "name": "giverrion",
       "shinies": 1334
     },
     {
-      "rank": 661,
+      "rank": 662,
       "name": "green_zero",
       "shinies": 1334
     },
     {
-      "rank": 662,
+      "rank": 663,
       "name": "haughtsauce",
       "shinies": 1334
     },
     {
-      "rank": 663,
+      "rank": 664,
       "name": "hiiii_chuuu",
       "shinies": 1334
     },
     {
-      "rank": 664,
+      "rank": 665,
       "name": "hioide_",
       "shinies": 1334
     },
     {
-      "rank": 665,
-      "name": "hunterdreas",
-      "shinies": 1334
-    },
-    {
       "rank": 666,
-      "name": "imamuffinlol_",
+      "name": "hunterdreas",
       "shinies": 1334
     },
     {
