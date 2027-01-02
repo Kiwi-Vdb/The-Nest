@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798899430,
+  "generatedAt": 1798899566,
   "totalViewers": 1543,
-  "totalShinies": 6513740,
+  "totalShinies": 6513424,
   "pageSize": 100,
   "entries": [
     {
@@ -936,38 +936,38 @@
     },
     {
       "rank": 187,
-      "name": "kingjaos",
-      "shinies": 7266
-    },
-    {
-      "rank": 188,
       "name": "chickenman6712",
       "shinies": 7242
     },
     {
-      "rank": 189,
+      "rank": 188,
       "name": "chrisgw",
       "shinies": 7156
     },
     {
-      "rank": 190,
+      "rank": 189,
       "name": "timonviper",
       "shinies": 7152
     },
     {
-      "rank": 191,
+      "rank": 190,
       "name": "thechronographer",
       "shinies": 7122
     },
     {
-      "rank": 192,
+      "rank": 191,
       "name": "ionnerai",
       "shinies": 7006
     },
     {
-      "rank": 193,
+      "rank": 192,
       "name": "tauruies",
       "shinies": 7004
+    },
+    {
+      "rank": 193,
+      "name": "kingjaos",
+      "shinies": 6950
     },
     {
       "rank": 194,
