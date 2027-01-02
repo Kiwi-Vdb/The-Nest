@@ -18,7 +18,7 @@
     "updatedAt": "2026-11-27T12:12:13Z"
   },
   "live": true,
-  "viewers": 37,
+  "viewers": 39,
   "title": "All Nighter to fix sleep pattern before Work. Pray for me!",
   "gameId": "517109",
   "gameName": "Beyond All Reason",
@@ -27,8 +27,8 @@
   "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itsvdb-{width}x{height}.jpg",
   "channel": "itsvdb",
   "twitchUrl": "https://www.twitch.tv/itsVDB",
-  "statusUpdatedAt": 1798904632,
-  "clipsUpdatedAt": 1798899831,
+  "statusUpdatedAt": 1798904663,
+  "clipsUpdatedAt": 1798904665,
   "clips": [
     {
       "id": "CovertDignifiedArugulaTebowing-dxGvS9gHaV3j82WX",
@@ -36,7 +36,7 @@
       "url": "https://www.twitch.tv/itsvdb/clip/CovertDignifiedArugulaTebowing-dxGvS9gHaV3j82WX",
       "embedUrl": "https://clips.twitch.tv/embed?clip=CovertDignifiedArugulaTebowing-dxGvS9gHaV3j82WX",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fba2afa7-3b7a-42f0-9f6b-46e1bb9b584b/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 7,
+      "views": 8,
       "duration": 35.1,
       "createdAt": "2027-01-02T13:05:32Z"
     },
@@ -46,7 +46,7 @@
       "url": "https://www.twitch.tv/itsvdb/clip/AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
       "embedUrl": "https://clips.twitch.tv/embed?clip=AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cdbd3517-6df1-4ea3-874e-afec385e854c/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 78,
+      "views": 79,
       "duration": 27.2,
       "createdAt": "2026-12-29T21:58:45Z"
     },
