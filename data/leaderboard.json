@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798886913,
+  "generatedAt": 1798886917,
   "totalViewers": 1532,
-  "totalShinies": 6364054,
+  "totalShinies": 6364388,
   "pageSize": 100,
   "entries": [
     {
@@ -446,18 +446,18 @@
     },
     {
       "rank": 89,
+      "name": "iyc2",
+      "shinies": 13232
+    },
+    {
+      "rank": 90,
       "name": "coffeeconceder",
       "shinies": 13088
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "toszii",
       "shinies": 12974
-    },
-    {
-      "rank": 91,
-      "name": "iyc2",
-      "shinies": 12898
     },
     {
       "rank": 92,
