@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798876933,
+  "generatedAt": 1798876993,
   "totalViewers": 1524,
-  "totalShinies": 6202702,
+  "totalShinies": 6202852,
   "pageSize": 100,
   "entries": [
     {
@@ -881,22 +881,22 @@
     },
     {
       "rank": 176,
-      "name": "sh4zbot",
+      "name": "mathwiz247",
       "shinies": 6486
     },
     {
       "rank": 177,
+      "name": "sh4zbot",
+      "shinies": 6486
+    },
+    {
+      "rank": 178,
       "name": "alubum",
       "shinies": 6338
     },
     {
-      "rank": 178,
-      "name": "arksalot",
-      "shinies": 6336
-    },
-    {
       "rank": 179,
-      "name": "mathwiz247",
+      "name": "arksalot",
       "shinies": 6336
     },
     {
