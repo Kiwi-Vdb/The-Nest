@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798902593,
+  "generatedAt": 1798902615,
   "totalViewers": 1544,
-  "totalShinies": 6565250,
+  "totalShinies": 6565400,
   "pageSize": 100,
   "entries": [
     {
@@ -1251,18 +1251,18 @@
     },
     {
       "rank": 250,
+      "name": "climate_changer",
+      "shinies": 5256
+    },
+    {
+      "rank": 251,
       "name": "fkingcow",
       "shinies": 5156
     },
     {
-      "rank": 251,
+      "rank": 252,
       "name": "rosiescarlet",
       "shinies": 5154
-    },
-    {
-      "rank": 252,
-      "name": "climate_changer",
-      "shinies": 5106
     },
     {
       "rank": 253,
