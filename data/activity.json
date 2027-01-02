@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798868065,
+  "generatedAt": 1798869023,
   "count": 50,
   "activities": [
     {
@@ -71,14 +71,6 @@
       "rarity": "common",
       "category": "Text Effect",
       "rewardType": "text effect"
-    },
-    {
-      "id": "6847937ba81fa0cb",
-      "type": "prediction",
-      "who": "bar_outofmana",
-      "text": "won 3,000 Shinies in a prediction: Who wins?",
-      "timestamp": 1797715832,
-      "amount": 3000
     },
     {
       "id": "383545d8ee990cef",
@@ -499,6 +491,16 @@
       "rarity": "common",
       "category": "Text Effect",
       "rewardType": "text effect"
+    },
+    {
+      "id": "e4518503ca3bf08d",
+      "type": "unlock",
+      "who": "simplygraceful_",
+      "text": "unlocked Santa Hat",
+      "timestamp": 1793092677,
+      "rarity": "common",
+      "category": "Kiwi Hat",
+      "rewardType": "cosmetic"
     }
   ]
 }
