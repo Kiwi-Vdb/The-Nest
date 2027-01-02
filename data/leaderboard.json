@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798898682,
+  "generatedAt": 1798898742,
   "totalViewers": 1542,
-  "totalShinies": 6509588,
+  "totalShinies": 6510588,
   "pageSize": 100,
   "entries": [
     {
@@ -406,23 +406,23 @@
     },
     {
       "rank": 81,
+      "name": "rgricus",
+      "shinies": 15012
+    },
+    {
+      "rank": 82,
       "name": "nightfalldeceit",
       "shinies": 14762
     },
     {
-      "rank": 82,
+      "rank": 83,
       "name": "rowanmorseyt",
       "shinies": 14274
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "heltoff",
       "shinies": 14214
-    },
-    {
-      "rank": 84,
-      "name": "rgricus",
-      "shinies": 14012
     },
     {
       "rank": 85,
