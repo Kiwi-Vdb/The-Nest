@@ -27,8 +27,8 @@
   "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itsvdb-{width}x{height}.jpg",
   "channel": "itsvdb",
   "twitchUrl": "https://www.twitch.tv/itsVDB",
-  "statusUpdatedAt": 1798906117,
-  "clipsUpdatedAt": 1798905873,
+  "statusUpdatedAt": 1798906147,
+  "clipsUpdatedAt": 1798906175,
   "clips": [
     {
       "id": "CovertDignifiedArugulaTebowing-dxGvS9gHaV3j82WX",
@@ -46,7 +46,7 @@
       "url": "https://www.twitch.tv/itsvdb/clip/AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
       "embedUrl": "https://clips.twitch.tv/embed?clip=AntsyTenderStarCharlietheUnicorn-OFTQcMib1TR8THNX",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cdbd3517-6df1-4ea3-874e-afec385e854c/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "views": 79,
+      "views": 80,
       "duration": 27.2,
       "createdAt": "2026-12-29T21:58:45Z"
     },
