@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798893732,
+  "generatedAt": 1798893792,
   "totalViewers": 1538,
-  "totalShinies": 6448690,
+  "totalShinies": 6449690,
   "pageSize": 100,
   "entries": [
     {
@@ -241,23 +241,23 @@
     },
     {
       "rank": 48,
+      "name": "sashkorin",
+      "shinies": 23646
+    },
+    {
+      "rank": 49,
       "name": "axoim_",
       "shinies": 23348
     },
     {
-      "rank": 49,
+      "rank": 50,
       "name": "lordjammacus",
       "shinies": 23198
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "laggyaskittens",
       "shinies": 23088
-    },
-    {
-      "rank": 51,
-      "name": "sashkorin",
-      "shinies": 22646
     },
     {
       "rank": 52,
