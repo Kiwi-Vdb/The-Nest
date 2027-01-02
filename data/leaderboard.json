@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798885423,
+  "generatedAt": 1798885550,
   "totalViewers": 1531,
-  "totalShinies": 6317230,
+  "totalShinies": 6317898,
   "pageSize": 100,
   "entries": [
     {
@@ -161,18 +161,18 @@
     },
     {
       "rank": 32,
+      "name": "hells_hound_",
+      "shinies": 34104
+    },
+    {
+      "rank": 33,
       "name": "deverhr",
       "shinies": 34082
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "imth3apollo",
       "shinies": 33978
-    },
-    {
-      "rank": 34,
-      "name": "hells_hound_",
-      "shinies": 33770
     },
     {
       "rank": 35,
@@ -401,18 +401,18 @@
     },
     {
       "rank": 80,
+      "name": "rgricus",
+      "shinies": 14012
+    },
+    {
+      "rank": 81,
       "name": "bizzyrex",
       "shinies": 13943
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "freakofnature122",
       "shinies": 13822
-    },
-    {
-      "rank": 82,
-      "name": "rgricus",
-      "shinies": 13678
     },
     {
       "rank": 83,
