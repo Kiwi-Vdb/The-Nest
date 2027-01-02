@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798870944,
+  "generatedAt": 1798871225,
   "totalViewers": 1519,
-  "totalShinies": 6137652,
+  "totalShinies": 6136852,
   "pageSize": 100,
   "entries": [
     {
@@ -106,13 +106,13 @@
     },
     {
       "rank": 21,
-      "name": "mesaber",
-      "shinies": 49106
+      "name": "muhmonkey",
+      "shinies": 48690
     },
     {
       "rank": 22,
-      "name": "muhmonkey",
-      "shinies": 48690
+      "name": "mesaber",
+      "shinies": 48306
     },
     {
       "rank": 23,
