@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798902528,
+  "generatedAt": 1798902593,
   "totalViewers": 1544,
-  "totalShinies": 6564916,
+  "totalShinies": 6565250,
   "pageSize": 100,
   "entries": [
     {
@@ -601,38 +601,38 @@
     },
     {
       "rank": 120,
+      "name": "appel_juices",
+      "shinies": 10340
+    },
+    {
+      "rank": 121,
       "name": "skvonchboyz",
       "shinies": 10338
     },
     {
-      "rank": 121,
+      "rank": 122,
       "name": "allisonzera",
       "shinies": 10336
     },
     {
-      "rank": 122,
+      "rank": 123,
       "name": "heavywater00",
       "shinies": 10312
     },
     {
-      "rank": 123,
+      "rank": 124,
       "name": "aidannaut",
       "shinies": 10302
     },
     {
-      "rank": 124,
+      "rank": 125,
       "name": "evil_potato__",
       "shinies": 10144
     },
     {
-      "rank": 125,
+      "rank": 126,
       "name": "jadedkross",
       "shinies": 10058
-    },
-    {
-      "rank": 126,
-      "name": "appel_juices",
-      "shinies": 10006
     },
     {
       "rank": 127,
