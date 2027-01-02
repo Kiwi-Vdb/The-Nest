@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798869547,
+  "generatedAt": 1798869623,
   "totalViewers": 1495,
-  "totalShinies": 6111966,
+  "totalShinies": 6112450,
   "pageSize": 100,
   "entries": [
     {
@@ -451,27 +451,27 @@
     },
     {
       "rank": 90,
+      "name": "ruphin",
+      "shinies": 12608
+    },
+    {
+      "rank": 91,
       "name": "blopson",
       "shinies": 12510
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "bartender_11",
       "shinies": 12496
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "florio_bar",
       "shinies": 12272
     },
     {
-      "rank": 93,
-      "name": "daddy_aurora",
-      "shinies": 12124
-    },
-    {
       "rank": 94,
-      "name": "ruphin",
+      "name": "daddy_aurora",
       "shinies": 12124
     },
     {
